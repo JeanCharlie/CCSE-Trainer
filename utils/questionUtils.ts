@@ -1,0 +1,101 @@
+import { DatosCCSE, PreguntaSeleccionada } from '../types';
+import datosCCSE from '../data/questions.json';
+import { mezclarArray } from '../lib/helpers';
+import { DISTRIBUCION_PREGUNTAS } from '../constants';
+
+// Función para seleccionar preguntas aleatorias de una tarea
+function seleccionarPreguntasAleatorias(
+  preguntas: any[],
+  cantidad: number
+): PreguntaSeleccionada[] {
+  const preguntasMezcladas = mezclarArray(preguntas);
+  return preguntasMezcladas.slice(0, cantidad).map(p => ({
+    ...p,
+    respuestaUsuario: undefined,
+    esCorrecta: undefined,
+  }));
+}
+
+/**
+ * Genera una prueba aleatoria con la distribución oficial de preguntas
+ */
+export function generarPruebaAleatoria(): PreguntaSeleccionada[] {
+  const datos = datosCCSE as DatosCCSE;
+  
+  // Seleccionar preguntas según la distribución oficial definida en constantes
+  const preguntasTarea1 = seleccionarPreguntasAleatorias(
+    datos.tarea1.preguntas, 
+    DISTRIBUCION_PREGUNTAS.TAREA_1
+  );
+  const preguntasTarea2 = seleccionarPreguntasAleatorias(
+    datos.tarea2.preguntas, 
+    DISTRIBUCION_PREGUNTAS.TAREA_2
+  );
+  const preguntasTarea3 = seleccionarPreguntasAleatorias(
+    datos.tarea3.preguntas, 
+    DISTRIBUCION_PREGUNTAS.TAREA_3
+  );
+  
+  // Combinar todas las preguntas en orden (Tarea 1, luego Tarea 2, luego Tarea 3)
+  return [...preguntasTarea1, ...preguntasTarea2, ...preguntasTarea3];
+}
+
+/**
+ * Obtiene información sobre las tareas y su distribución
+ */
+export function obtenerInformacionTareas() {
+  const datos = datosCCSE as DatosCCSE;
+  return {
+    tarea1: {
+      nombre: datos.tarea1.nombre,
+      totalPreguntas: datos.tarea1.preguntas.length,
+      preguntasEnPrueba: DISTRIBUCION_PREGUNTAS.TAREA_1,
+    },
+    tarea2: {
+      nombre: datos.tarea2.nombre,
+      totalPreguntas: datos.tarea2.preguntas.length,
+      preguntasEnPrueba: DISTRIBUCION_PREGUNTAS.TAREA_2,
+    },
+    tarea3: {
+      nombre: datos.tarea3.nombre,
+      totalPreguntas: datos.tarea3.preguntas.length,
+      preguntasEnPrueba: DISTRIBUCION_PREGUNTAS.TAREA_3,
+    },
+  };
+}
+
+/**
+ * @deprecated Usa formatearTiempo de lib/formatters.ts
+ */
+export { formatearTiempo } from '../lib/formatters';
+
+/**
+ * @deprecated Usa obtenerColorAcierto de lib/formatters.ts
+ */
+export { obtenerColorAcierto } from '../lib/formatters';
+
+/**
+ * Obtiene todas las preguntas de todas las tareas
+ */
+export function obtenerTodasLasPreguntas(): PreguntaSeleccionada[] {
+  const datos = datosCCSE as DatosCCSE;
+  const todasLasPreguntas = [
+    ...datos.tarea1.preguntas,
+    ...datos.tarea2.preguntas,
+    ...datos.tarea3.preguntas
+  ];
+  return todasLasPreguntas.map(p => ({
+    ...p,
+    respuestaUsuario: undefined,
+    esCorrecta: undefined,
+  }));
+}
+
+/**
+ * Obtiene una pregunta aleatoria de todas las tareas disponibles
+ */
+export function obtenerPreguntaAleatoria(): PreguntaSeleccionada {
+  const todasLasPreguntas = obtenerTodasLasPreguntas();
+  const indiceAleatorio = Math.floor(Math.random() * todasLasPreguntas.length);
+  return todasLasPreguntas[indiceAleatorio];
+} 

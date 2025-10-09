@@ -1,0 +1,3437 @@
+{
+  "tarea1": {
+    "nombre": "Gobierno, legislación y participación ciudadana",
+    "preguntas": [
+      {
+        "id": "t1_001",
+        "code_range": "1001",
+        "tipo": "opcion_multiple",
+        "pregunta": "España es...",
+        "opciones": [
+          "Monarquía parlamentaria",
+          "República federal",
+          "Monarquía absoluta"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t1_002",
+        "code_range": "1002",
+        "tipo": "opcion_multiple",
+        "pregunta": "La ley fundamental de España se llama...",
+        "opciones": [
+          "Constitución",
+          "Ley básica",
+          "Ordenamiento escencial"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t1_003",
+        "code_range": "1003",
+        "tipo": "opcion_multiple",
+        "pregunta": "Según la Constitución española, la soberanía nacional reside en...",
+        "opciones": [
+          "El pueblo español",
+          "El congreso de los diputados",
+          "El Gobierno del Estado"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t1_004",
+        "code_range": "1004",
+        "tipo": "opcion_multiple",
+        "pregunta": "El instituto de las Mujeres es...",
+        "opciones": [
+          "Una institución europea",
+          "Un organismo español",
+          "Una ONG"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t1_005",
+        "code_range": "1005",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Cuántas religiones oficiales hay en España?",
+        "opciones": [
+          "Ninguna",
+          "Una",
+          "Dos"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t1_006",
+        "code_range": "1006",
+        "tipo": "opcion_multiple",
+        "pregunta": "El castellano o español es lengua oficial...",
+        "opciones": [
+          "en toda España",
+          "solo donde no hay otras lenguas",
+          "en toda la Península Ibérica"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t1_007",
+        "code_range": "1007",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Cúal de estas fuerzas de seguridad es de ámbito autónomo?",
+        "opciones": [
+          "Policía local.",
+          "La Guardia Civil.",
+          "Policía Foral de Navarra."
+        ],
+        "respuestaCorrecta": 2
+      },
+      {
+        "id": "t1_008",
+        "code_range": "1008",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Qué fuerza de seguridad está en toda España?",
+        "opciones": [
+          "La Policía Foral de Navarra",
+          "La Guardia Civil",
+          "Los Mossos d'Esquadra"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t1_009",
+        "code_range": "1009",
+        "tipo": "opcion_multiple",
+        "pregunta": "En la Constitución española se establece la separación de poderes: el poder legislativo, el poder ejecutivo y...",
+        "opciones": [
+          "judicial",
+          "informativo",
+          "político"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t1_010",
+        "code_range": "1010",
+        "tipo": "opcion_multiple",
+        "pregunta": "La bandera de España debe utilizarse...",
+        "opciones": [
+          "solo los días de fiesta oficial",
+          "en todos los edificios públicos",
+          "solo en actos del Gobierno español"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t1_011",
+        "code_range": "1011",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Quién fue el primer Rey de España?",
+        "opciones": [
+          "Fernando VII",
+          "Carlos I",
+          "Juan Carlos I"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t1_012",
+        "code_range": "1012",
+        "tipo": "opcion_multiple",
+        "pregunta": "La gestión de la sanidad es competencia de...",
+        "opciones": [
+          "el Estado",
+          "las Comunidades Autónomas",
+          "los ayuntamientos"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t1_013",
+        "code_range": "1013",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Quién fue el 1er presidente del Gobierno de España en democracia?",
+        "opciones": [
+          "Mariano Rajoy",
+          "Adolfo Suárez",
+          "José Luis Rodríguez Zapatero"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t1_014",
+        "code_range": "1014",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Cuál de estos organismos se encarga de interpretar la Constitución?",
+        "opciones": [
+          "el Poder Constitucional",
+          "el Tribunal Constitucional",
+          "el Consejo General del Poder Judicial"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t1_015",
+        "code_range": "1015",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Quién modera el funcionamiento de las instituciones españolas?",
+        "opciones": [
+          "El presidente del Gobierno",
+          "El rey",
+          "El director de la RAE"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t1_016",
+        "code_range": "1016",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Cómo se llama la cámara de representación territorial?",
+        "opciones": [
+          "Senado",
+          "Diputación permanente",
+          "Congreso de los Diputados"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t1_017",
+        "code_range": "1017",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Cuántas ciudades autónomas hay en España?",
+        "opciones": [
+          "17",
+          "2",
+          "50"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t1_018",
+        "code_range": "1018",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Cómo se aprobó la Constitución?",
+        "opciones": [
+          "Por ley",
+          "En referéndum",
+          "Lo mandó el rey"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t1_019",
+        "code_range": "1019",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Cómo se llama la ley más importante de cada Comunidad Autónoma?",
+        "opciones": [
+          "Estatuto de Autonomía",
+          "Normativa autonómica",
+          "Ley de la comunidad"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t1_020",
+        "code_range": "1020",
+        "tipo": "opcion_multiple",
+        "pregunta": "Las instalaciones culturales y deportivas públicas son competencia del...",
+        "opciones": [
+          "Ayuntamiento",
+          "Ministerio de Educación",
+          "Gobierno federal"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t1_021",
+        "code_range": "1021",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Quién dirige la administración militar de España?",
+        "opciones": [
+          "Los ayuntamientos",
+          "El Gobierno",
+          "Las Cortes Generales"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t1_022",
+        "code_range": "1022",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Qué hay en la Islas Baleares, en vez de diputaciones?",
+        "opciones": [
+          "Cabildos",
+          "Consejos Insulares",
+          "Congresos"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t1_023",
+        "code_range": "1023",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Qué ciudad tiene más habitantes?",
+        "opciones": [
+          "Sevilla",
+          "Barcelona",
+          "Saragossa"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t1_024",
+        "code_range": "1024",
+        "tipo": "opcion_multiple",
+        "pregunta": "Las Cortes Generales representan...",
+        "opciones": [
+          "Al pueblo español",
+          "a los partidos políticos",
+          "a los ministros"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t1_025",
+        "code_range": "1025",
+        "tipo": "opcion_multiple",
+        "pregunta": "El Congreso de Diputados y el Senado constituyen el poder...",
+        "opciones": [
+          "legislativo",
+          "ejecutivo",
+          "judicial"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t1_026",
+        "code_range": "1026",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Qué ley dicta el Gobierno en casos de especial urgencia?",
+        "opciones": [
+          "El decreto ley",
+          "La ley orgánica",
+          "La ley ordinaria"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t1_027",
+        "code_range": "1027",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Cuántas Comunidades Autónomas hay en España?",
+        "opciones": [
+          "17",
+          "8",
+          "25"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t1_028",
+        "code_range": "1028",
+        "tipo": "opcion_multiple",
+        "pregunta": "Los colores de la bandera de España son...",
+        "opciones": [
+          "blanco y rojo",
+          "rojo y amarillo",
+          "amarillo y blanco"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t1_029",
+        "code_range": "1029",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Dónde está la sede del Gobierno de España?",
+        "opciones": [
+          "Madrid",
+          "Barcelona",
+          "Sevilla"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t1_030",
+        "code_range": "1030",
+        "tipo": "opcion_multiple",
+        "pregunta": "La bandera azul con 12 estrellas amarillas en círculo es la bandera de...",
+        "opciones": [
+          "la Unión Europea",
+          "la Organización de Seguridad y Cooperación en Europa",
+          "la Comisión Europea"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t1_031",
+        "code_range": "1031",
+        "tipo": "opcion_multiple",
+        "pregunta": "en las elecciones generales se vota a...",
+        "opciones": [
+          "Diputados y senadores",
+          "Ministros y ministras",
+          "Alcaldes y concejales"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t1_032",
+        "code_range": "1032",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Qué lengua es oficial en el País Vasco?",
+        "opciones": [
+          "El bable",
+          "El aragonés",
+          "El euskera"
+        ],
+        "respuestaCorrecta": 2
+      },
+      {
+        "id": "t1_033",
+        "code_range": "1033",
+        "tipo": "opcion_multiple",
+        "pregunta": "Todos los españoles tienen el deber de conocer la lengua...",
+        "opciones": [
+          "autonómica del Estado",
+          "oficial del Estado",
+          "local del Estado"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t1_034",
+        "code_range": "1034",
+        "tipo": "opcion_multiple",
+        "pregunta": "El aranés es una lengua cooficial que se habla en un pequeño territorio de...",
+        "opciones": [
+          "Cataluña",
+          "La Rioja",
+          "Aragón"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t1_035",
+        "code_range": "1035",
+        "tipo": "opcion_multiple",
+        "pregunta": "Las instituciones de una comunidad autónoma son: la asamblea legislativa, el consejo de gobierno y...",
+        "opciones": [
+          "la diputación",
+          "el presidente",
+          "el Delegado del Gobierno"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t1_036",
+        "code_range": "1036",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Cuál de estas lenguas es cooficial de una comunidad autónoma?",
+        "opciones": [
+          "El gallego",
+          "El aragonés",
+          "El murciano"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t1_037",
+        "code_range": "1037",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Qué institución tiene como fin la promoción de la enseñanza de la lengua española y la difusión de la cultura en español?",
+        "opciones": [
+          "El Instituto Nacional de Administración Pública",
+          "El Instituto Nacional de Estadística",
+          "El Instituto Cervantes"
+        ],
+        "respuestaCorrecta": 2
+      },
+      {
+        "id": "t1_038",
+        "code_range": "1038",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Cuál de estos organismos trabaja para conseguir la normalización de la lengua española?",
+        "opciones": [
+          "El Institut Ramon Llull",
+          "El Instituto Cervantes",
+          "La RAE"
+        ],
+        "respuestaCorrecta": 2
+      },
+      {
+        "id": "t1_039",
+        "code_range": "1039",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Dónde vive el presidente del Gobierno?",
+        "opciones": [
+          "En el Palacio Real",
+          "En el Palacio de la Zarzuela",
+          "En el Palacio de la Moncloa"
+        ],
+        "respuestaCorrecta": 2
+      },
+      {
+        "id": "t1_040",
+        "code_range": "1040",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Cuál de los siguientes cuerpos forman parte de las Fuerzas Armadas?",
+        "opciones": [
+          "La Policia Foral",
+          "La Guardia Civil",
+          "El Ejercito del Aire"
+        ],
+        "respuestaCorrecta": 2
+      },
+      {
+        "id": "t1_041",
+        "code_range": "1041",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Quiénes forman parte del gobierno?",
+        "opciones": [
+          "Los ministros",
+          "Los concejales",
+          "Los alcaldes"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t1_042",
+        "code_range": "1042",
+        "tipo": "opcion_multiple",
+        "pregunta": "España es un...",
+        "opciones": [
+          "estado social y democrático de Derecho",
+          "estado libre asociado",
+          "estado confederado"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t1_043",
+        "code_range": "1043",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Cuál de las siguientes siglas corresponde a un partido político?",
+        "opciones": [
+          "PP",
+          "PIB",
+          "UE"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t1_044",
+        "code_range": "1044",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Qué título tiene la futura reina, hija del rey?",
+        "opciones": [
+          "Princesa de Asturias",
+          "Princesa de Aragón",
+          "Duquesa de Alba"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t1_045",
+        "code_range": "1045",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Con qué rey se restaura la democracia en España después del régimen de Franco?",
+        "opciones": [
+          "Carlos III",
+          "Alfonso XIII",
+          "Juan Carlos I"
+        ],
+        "respuestaCorrecta": 2
+      },
+      {
+        "id": "t1_046",
+        "code_range": "1046",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿En qué año se aprobó la Constitución Española?",
+        "opciones": [
+          "1957",
+          "1978",
+          "2001"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t1_047",
+        "code_range": "1047",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Cuántas comunidades autónomas tienen su propia bandera?",
+        "opciones": [
+          "Ninguna",
+          "Todas",
+          "Las que tienen una lengua cooficial"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t1_048",
+        "code_range": "1048",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Qué organismo oficial atiende las quejas de los ciudadanos por el mal funcionamiento de las administraciones?",
+        "opciones": [
+          "La Oficina de Atención al Consumidor",
+          "La Policia Nacional",
+          "El defensor del pueblo"
+        ],
+        "respuestaCorrecta": 2
+      },
+      {
+        "id": "t1_049",
+        "code_range": "1049",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Cuántas firmas, como mínimo, son necesarias para presentar una propuesta de ley?",
+        "opciones": [
+          "250.000",
+          "100.000",
+          "500.000"
+        ],
+        "respuestaCorrecta": 2
+      },
+      {
+        "id": "t1_050",
+        "code_range": "1050",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿A cuál de estas organizaciones internacionales pertenece España?",
+        "opciones": [
+          "Al Mercado Común del Sur (MERCOSUR)",
+          "A la Organización de las Naciones Unidas (ONU)",
+          "A la Unión Económica Euroasiática (UEE)"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t1_051",
+        "code_range": "1051",
+        "tipo": "opcion_multiple",
+        "pregunta": "En la organización de la administración se distinguen 3 niveles: central, autonómico y...",
+        "opciones": [
+          "estatal",
+          "regional",
+          "local"
+        ],
+        "respuestaCorrecta": 2
+      },
+      {
+        "id": "t1_052",
+        "code_range": "1052",
+        "tipo": "opcion_multiple",
+        "pregunta": "El poder legislativo corresponde...",
+        "opciones": [
+          "al presidente y los ministros",
+          "a los jueces y magistrados",
+          "a los diputados y senadores"
+        ],
+        "respuestaCorrecta": 2
+      },
+      {
+        "id": "t1_053",
+        "code_range": "1053",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Dónde vive el rey?",
+        "opciones": [
+          "En el Palacio de la Moneda",
+          "En el Palacio de la Zarzuela",
+          "En el Palacio de la Moncloa"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t1_054",
+        "code_range": "1054",
+        "tipo": "opcion_multiple",
+        "pregunta": "El nombre oficial del parlamento es...",
+        "opciones": [
+          "Cortes Generales",
+          "Congreso de los Diputados",
+          "Senado"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t1_055",
+        "code_range": "1055",
+        "tipo": "opcion_multiple",
+        "pregunta": "El Gobierno está formado por el presidente, uno o más vicepresidentes y...",
+        "opciones": [
+          "concelos",
+          "ministros",
+          "gobernadores"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t1_056",
+        "code_range": "1056",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Quiénes pueden reinar en España?",
+        "opciones": [
+          "Solo los hombres",
+          "Solo las mujeres",
+          "Tanto los hombres como las mujeres"
+        ],
+        "respuestaCorrecta": 2
+      },
+      {
+        "id": "t1_057",
+        "code_range": "1057",
+        "tipo": "opcion_multiple",
+        "pregunta": "el Tribunal de Cuentas depende de...",
+        "opciones": [
+          "La Presidencia del Gobierno",
+          "Las Cortes Generales",
+          "El ministerio de Hacienda"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t1_058",
+        "code_range": "1058",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Quién es la 3ra autoridad del Estado, después del rey y el presidente del Gobierno?",
+        "opciones": [
+          "El presidente del Senado",
+          "El ministro de Economía",
+          "El presidente del Congreso de los Diputados"
+        ],
+        "respuestaCorrecta": 2
+      },
+      {
+        "id": "t1_059",
+        "code_range": "1059",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Qué lengua es cooficial de las Islas Baleares?",
+        "opciones": [
+          "El catalán",
+          "El gallego",
+          "El euskera"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t1_060",
+        "code_range": "1060",
+        "tipo": "opcion_multiple",
+        "pregunta": "La Constitución defiende valores tales como la libertad, la igualdad, el pluralismo político y...",
+        "opciones": [
+          "la justicia",
+          "la solidaridad",
+          "la fraternidad"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t1_061",
+        "code_range": "1061",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Cuántos kilómetros cuadrados tiene España?",
+        "opciones": [
+          "100.000",
+          "500.000",
+          "1.000.000"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t1_062",
+        "code_range": "1062",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Cuántos millones de habitantes tiene España?",
+        "opciones": [
+          "35",
+          "48",
+          "62"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t1_063",
+        "code_range": "1063",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Cuál de estos es un órgano consultivo del Gobierno de España?",
+        "opciones": [
+          "El Parlamento Europeo",
+          "El Consejo de Estado",
+          "El Tribunal Constitucional"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t1_064",
+        "code_range": "1064",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Quién dirige la política exterior e interna de España?",
+        "opciones": [
+          "El rey",
+          "El Gobierno",
+          "El Congreso de los Diputados"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t1_065",
+        "code_range": "1065",
+        "tipo": "opcion_multiple",
+        "pregunta": "El defensor del pueblo depende de...",
+        "opciones": [
+          "el Consejo de Ministros",
+          "el Tribunal de Cuentas",
+          "las Cortes Generales"
+        ],
+        "respuestaCorrecta": 2
+      },
+      {
+        "id": "t1_066",
+        "code_range": "1066",
+        "tipo": "opcion_multiple",
+        "pregunta": "El Instituto Etxepare tiene como misión la difusión de...",
+        "opciones": [
+          "euskera y la cultura vasca",
+          "bable y la cultura cántabra",
+          "gallego y la cultura galaica"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t1_067",
+        "code_range": "1067",
+        "tipo": "opcion_multiple",
+        "pregunta": "La Comunidad Iberoamericana de Naciones está formada por...",
+        "opciones": [
+          "22 países de América y Europa",
+          "América del Sur y España",
+          "todos los países donde se habla español"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t1_068",
+        "code_range": "1068",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿La Secretaria Xeral de Política Lingüística difunde y promueve la lengua y la cultura...",
+        "opciones": [
+          "vascas",
+          "catalanas",
+          "gallegas"
+        ],
+        "respuestaCorrecta": 2
+      },
+      {
+        "id": "t1_069",
+        "code_range": "1069",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Cómo se llama el rey de España?",
+        "opciones": [
+          "Juan Carlos I",
+          "Felipe VI",
+          "Alfonso XIII"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t1_070",
+        "code_range": "1070",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Cómo se llama el órgano de gobierno de los jueces y magistrados?",
+        "opciones": [
+          "Tribunal Supremo",
+          "Consejo General del Poder Judicial",
+          "Consejo de Estado"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t1_071",
+        "code_range": "1071",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Quién aprueba los presupuestos generales del Estado?",
+        "opciones": [
+          "Las Cortes Generales",
+          "La Junta Electoral Central",
+          "El rey"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t1_072",
+        "code_range": "1072",
+        "tipo": "opcion_multiple",
+        "pregunta": "La Constitución española es...",
+        "opciones": [
+          "ley fundamental",
+          "parte de otra ley",
+          "ley secundaria"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t1_073",
+        "code_range": "1073",
+        "tipo": "opcion_multiple",
+        "pregunta": "Las Cortes Generales están compuestas por el Senado y...",
+        "opciones": [
+          "el Congreso de los Diputados",
+          "el Tribunal Supremo",
+          "el Consejo de Estado"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t1_074",
+        "code_range": "1074",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Quién elabora las leyes?",
+        "opciones": [
+          "el poder legislativo",
+          "el poder ejecutivo",
+          "el poder judicial"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t1_075",
+        "code_range": "1075",
+        "tipo": "opcion_multiple",
+        "pregunta": "La defensa de la integridad territorial de España corresponde a...",
+        "opciones": [
+          "la Policia Nacional y la Guardia Civil",
+          "las Fuerzas Armadas",
+          "la Policía Nacional y las policías autonómicas"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t1_076",
+        "code_range": "1076",
+        "tipo": "opcion_multiple",
+        "pregunta": "El Ejército español participa desde 1989 en misiones de paz de la...",
+        "opciones": [
+          "Organización de Estados Iberoamericanos (OEI)",
+          "Unión Europea Occidental (UEO)",
+          "Organización de las Naciones Unidas (ONU)"
+        ],
+        "respuestaCorrecta": 2
+      },
+      {
+        "id": "t1_077",
+        "code_range": "1077",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Quién vigila puertos y aeropuertos, fronteras y costas?",
+        "opciones": [
+          "la Policía Nacional",
+          "la Guardia Civil",
+          "las Policía Local"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t1_078",
+        "code_range": "1078",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Quién hace el control de pasaportes en la frontera de España?",
+        "opciones": [
+          "la Policía Nacional",
+          "la Guardia Civil",
+          "las Policía Local"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t1_079",
+        "code_range": "1079",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Quién controla la circulación de coches en las ciudades?",
+        "opciones": [
+          "la Policía Nacional",
+          "la Guardia Civil",
+          "las Policía Local"
+        ],
+        "respuestaCorrecta": 2
+      },
+      {
+        "id": "t1_080",
+        "code_range": "1080",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Cómo se llama la policia autonómica de Cataluña?",
+        "opciones": [
+          "Guardia Civil",
+          "Ertzaintza",
+          "Mossos d'Esquadra"
+        ],
+        "respuestaCorrecta": 2
+      },
+      {
+        "id": "t1_081",
+        "code_range": "1081",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Cómo se llama la policia autonómica del País Vasco?",
+        "opciones": [
+          "Guardia Civil",
+          "Ertzaintza",
+          "Mossos d'Esquadra"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t1_082",
+        "code_range": "1082",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Desde qué año es rey de España Felipe VI?",
+        "opciones": [
+          "2014",
+          "2020",
+          "1975"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t1_083",
+        "code_range": "1083",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Quién regula el tráfico en los pueblos y ciudades?",
+        "opciones": [
+          "La Policía Local",
+          "La Guardia Civil",
+          "La Protección Civil"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t1_084",
+        "code_range": "1084",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Quién puede presentar una queja al Defensor del Pueblo?",
+        "opciones": [
+          "Solo los ciudadanos legalmente residentes",
+          "Solos los españoles mayores de 18 años",
+          "Todos los ciudadanos, españoles o extranjeros"
+        ],
+        "respuestaCorrecta": 2
+      },
+      {
+        "id": "t1_085",
+        "code_range": "1085",
+        "tipo": "opcion_multiple",
+        "pregunta": "En España el voto en las elecciones es...",
+        "opciones": [
+          "un derecho",
+          "un deber",
+          "una obligación"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t1_086",
+        "code_range": "1086",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Quién vigila el tráfico en las carreteras?",
+        "opciones": [
+          "La Policía Nacional",
+          "La Guardia Civil",
+          "La Protección Civil"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t1_087",
+        "code_range": "1087",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Qué organismo se encarga de recaudar los impuestos?",
+        "opciones": [
+          "El Tribunal de Cuentas",
+          "La Agencia Tributaria",
+          "El Consejo Económico y Social"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t1_088",
+        "code_range": "1088",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Dónde se publican las leyes nacionales?",
+        "opciones": [
+          "En el Boletín Oficial del Estado (BOE)",
+          "En el Portal de la Administración Electrónica (PAE)",
+          "En el Boletín del Instituto Nacional de Estadística (INE)"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t1_089",
+        "code_range": "1089",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Cómo se llaman los órganos de gobierno que solo existen en Canarias?",
+        "opciones": [
+          "Cabildos",
+          "Consejos Insulares",
+          "Diputaciones"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t1_090",
+        "code_range": "1090",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Dónde ofrece el Gobierno toda la información sobre novedades e iniciativas de la Administración Electrónica?",
+        "opciones": [
+          "En el Portal de la Administración Electrónica (PAE)",
+          "En el Boletín Oficial del Estado (BOE)",
+          "En el Boletín del Instituto Nacional de Estadística (INE)"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t1_091",
+        "code_range": "1091",
+        "tipo": "opcion_multiple",
+        "pregunta": "Número de teléfono de información de la Administración General del Estado",
+        "opciones": [
+          "010",
+          "060",
+          "091"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t1_092",
+        "code_range": "1092",
+        "tipo": "opcion_multiple",
+        "pregunta": "España está organizada en...",
+        "opciones": [
+          "comunidades autónomas",
+          "cantones",
+          "estados federales"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t1_093",
+        "code_range": "1093",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Cuántos partidos políticos hay en España?",
+        "opciones": [
+          "Ninguno",
+          "Uno",
+          "Muchos"
+        ],
+        "respuestaCorrecta": 2
+      },
+      {
+        "id": "t1_094",
+        "code_range": "1094",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Dónde tiene lugar la envestidura del Presidente del Gobierno?",
+        "opciones": [
+          "En el Palacio de la Moncloa",
+          "En el Senado",
+          "En el Congreso de los Diputados"
+        ],
+        "respuestaCorrecta": 2
+      },
+      {
+        "id": "t1_095",
+        "code_range": "1095",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Quién tiene el mando supremo de las Fuerzas Armadas?",
+        "opciones": [
+          "El Presidente del Gobierno",
+          "El Rey",
+          "El Ministro de Defensa"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t1_096",
+        "code_range": "1096",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Quién es el representante del Estado en una Comunidad Autónoma?",
+        "opciones": [
+          "El Presidente de la Comunidad Autónoma",
+          "El delegado del Gobierno",
+          "El Presidente de la Asamblea Autonómica"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t1_097",
+        "code_range": "1097",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Cuántas provincias hay en España?",
+        "opciones": [
+          "45",
+          "50",
+          "55"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t1_098",
+        "code_range": "1098",
+        "tipo": "opcion_multiple",
+        "pregunta": "La enseñanza de las lenguas cooficiales es competencia...",
+        "opciones": [
+          "de la Comunidad Autónoma",
+          "del Estado",
+          "de la provincia"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t1_099",
+        "code_range": "1099",
+        "tipo": "opcion_multiple",
+        "pregunta": "El poder ejecutivo corresponde...",
+        "opciones": [
+          "al Gobierno del Estado",
+          "a los jueces y magistrados",
+          "al Congreso y al Senado"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t1_100",
+        "code_range": "1100",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Cuántas cámaras hay en el parlamento?",
+        "opciones": [
+          "Una",
+          "Dos",
+          "Tres"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t1_101",
+        "code_range": "1101",
+        "tipo": "opcion_multiple",
+        "pregunta": "El suministro de agua y el alumbrado de las ciudades es competencia de...",
+        "opciones": [
+          "El ayuntamiento. Urbanismo",
+          "El Ministerio de Obras Públicas",
+          "El Gobierno autonómico"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t1_102",
+        "code_range": "1102",
+        "tipo": "opcion_multiple",
+        "pregunta": "En materias como nacionalidad, inmigracion, emigración o extranjería solo tiene competencia...",
+        "opciones": [
+          "el Estado",
+          "las comunidades autónomas",
+          "los ayuntamientos"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t1_103",
+        "code_range": "1103",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Cuántas mujeres han sido presidentes del Gobierno de España?",
+        "opciones": [
+          "Ninguna",
+          "Una",
+          "Dos"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t1_104",
+        "code_range": "1104",
+        "tipo": "opcion_multiple",
+        "pregunta": "Las relaciones internacionales son competencia de...",
+        "opciones": [
+          "el Estado",
+          "las comunidades autónomas",
+          "los ayuntamientos"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t1_105",
+        "code_range": "1105",
+        "tipo": "opcion_multiple",
+        "pregunta": "El ayuntamiento está formado por el alcalde y...",
+        "opciones": [
+          "los concejales",
+          "los diputados",
+          "los senadores"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t1_106",
+        "code_range": "1106",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Quienes forman el Gobierno de las comunidades autónomas?",
+        "opciones": [
+          "El presidente y los ministros",
+          "El alcalde y los concejales",
+          "El presidente y los concejeros"
+        ],
+        "respuestaCorrecta": 2
+      },
+      {
+        "id": "t1_107",
+        "code_range": "1107",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Cuál es el órgano de gobierno en los municipios?",
+        "opciones": [
+          "El ayuntamiento",
+          "La diputación",
+          "El cabildo"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t1_108",
+        "code_range": "1108",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Cómo se llaman los órganos de gobierno de las provincias españolas?",
+        "opciones": [
+          "Cabildos",
+          "Consejos Insulares",
+          "Diputaciones"
+        ],
+        "respuestaCorrecta": 2
+      },
+      {
+        "id": "t1_109",
+        "code_range": "1109",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Cuál es el órgano del poder ejecutivo?",
+        "opciones": [
+          "El Gobierno",
+          "Las Fuerzas Armadas",
+          "Las Cortes Generales"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t1_110",
+        "code_range": "1110",
+        "tipo": "opcion_multiple",
+        "pregunta": "El idioma español también se llama...",
+        "opciones": [
+          "aragones",
+          "castellano",
+          "leonés"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t1_111",
+        "code_range": "1111",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿A quiénes se elige en las elecciones al Parlamento Europeo?",
+        "opciones": [
+          "A los ministros europeos",
+          "A los consejoros delegados",
+          "A los eurodiputados"
+        ],
+        "respuestaCorrecta": 2
+      },
+      {
+        "id": "t1_112",
+        "code_range": "1112",
+        "tipo": "opcion_multiple",
+        "pregunta": "Los españoles pueden votar a partir de los...",
+        "opciones": [
+          "16 años",
+          "18 años",
+          "21 años"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t1_113",
+        "code_range": "1113",
+        "tipo": "opcion_multiple",
+        "pregunta": "Algunos ciudadanos extranjeros pueden votar en las elecciones...",
+        "opciones": [
+          "municipales",
+          "autonómicas",
+          "generales"
+        ],
+        "respuestaCorrecta": 0
+      },  
+      {
+        "id": "t1_114",
+        "code_range": "1114",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Quién controla la gestión financiera del Estado?",
+        "opciones": [
+          "El Banco de España",
+          "La Agencia Tributaria",
+          "El Tribunal de Cuentas"
+        ],
+        "respuestaCorrecta": 2
+      },
+      {
+        "id": "t1_115",
+        "code_range": "1115",
+          "tipo": "opcion_multiple",
+        "pregunta": "¿A quiénes se elige en las elecciones generales?",
+        "opciones": [
+          "A los senadores y diputados",
+          "A los eurodiputados",
+          "A los concejales"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t1_116",
+        "code_range": "1116",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Cuántos miembros tiene el Congreso de los Diputados?",
+        "opciones": [
+          "300",
+          "350",
+          "400"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t1_117",
+        "code_range": "1117",
+        "tipo": "opcion_multiple",
+        "pregunta": "Los municipios y provincias forman parte de la Administración",
+        "opciones": [
+          "autonómica",
+          "local",
+          "central"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t1_118",
+        "code_range": "1118",
+        "tipo": "opcion_multiple",
+        "pregunta": "La comunidad autónoma más poblada de España es...",
+        "opciones": [
+          "Andalucía",
+          "Cataluña",
+          "Castilla y León"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t1_119",
+        "code_range": "1119",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Cómo se llama la organización que defiende los intereses de los trabajadores?",
+        "opciones": [
+          "Asociación",
+          "Partido",
+          "Sindicato"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t1_120",
+        "code_range": "1120",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Cuál de las siguientes personalidades ha sido presidente del Gobierno de España?",
+        "opciones": [
+          "José María Aznar",
+          "Manuel Fraga",
+          "Dolores Ibárruri"
+        ],
+        "respuestaCorrecta": 0
+      }
+    ]
+  },
+  "tarea2": {
+    "nombre": "Derechos y deberes fundamentales",
+    "preguntas": [
+      {
+        "id": "t2_001",
+        "code_range": "2001",
+        "tipo": "verdadero_falso",
+        "pregunta": "La mayoría de edad en España es a los 16 años",
+        "respuestaCorrecta": false
+      },
+      {
+        "id": "t2_002",
+        "code_range": "2002",
+        "tipo": "verdadero_falso",
+        "pregunta": "Los españoles que obtienen la nacionalidad por residencia deben esperar tres años para poder votar en las elecciones",
+        "respuestaCorrecta": false
+      },
+      {
+        "id": "t2_003",
+        "code_range": "2003",
+        "tipo": "verdadero_falso",
+        "pregunta": "Los jóvenes tienen derecho a participar libremente en el desarollo político del país",
+        "respuestaCorrecta": true
+      },
+      {
+        "id": "t2_004",
+        "code_range": "2004",
+        "tipo": "verdadero_falso",
+        "pregunta": "El funcionamiento de los partidos políticos tiene que ser democrático",
+        "respuestaCorrecta": true
+      },
+      {
+        "id": "t2_005",
+        "code_range": "2005",
+        "tipo": "verdadero_falso",
+        "pregunta": "Se puede obligar a alguien a decir cuáles son sus ideas políticas o religiosas",
+        "respuestaCorrecta": false
+      },
+      {
+        "id": "t2_006",
+        "code_range": "2006",
+        "tipo": "verdadero_falso",
+        "pregunta": "Se puede limitar a una persona el derecho a entrar y salir libremente de España por motivos ideológicos",
+        "respuestaCorrecta": false
+      },
+      {
+        "id": "t2_007",
+        "code_range": "2007",
+        "tipo": "verdadero_falso",
+        "pregunta": "La Educación Primaria (de 6 a 12 años) es gratuita y obligatoria",
+        "respuestaCorrecta": true
+      },
+      {
+        "id": "t2_008",
+        "code_range": "2008",
+        "tipo": "verdadero_falso",
+        "pregunta": "La Constitución garantiza el derecho de los españoles a una vivienda digna",
+        "respuestaCorrecta": true
+      },
+      {
+        "id": "t2_009",
+        "code_range": "2009",
+        "tipo": "verdadero_falso",
+        "pregunta": "La policia puede entrar en cualquier casa sin resolución judicial en cualquier momento",
+        "respuestaCorrecta": false
+      },
+      {
+        "id": "t2_010",
+        "code_range": "2010",
+        "tipo": "verdadero_falso",
+        "pregunta": "se garantiza el secreto de las comunicaciones de los españoles, salvo resolución judicial",
+        "respuestaCorrecta": true
+      },
+      {
+        "id": "t2_011",
+        "code_range": "2011",
+        "tipo": "verdadero_falso",
+        "pregunta": "Todos los españoles, ya sean mayores o menores de edad, tienen derecho a votar en las elecciones.",
+        "respuestaCorrecta": false
+      },
+      {
+        "id": "t2_012",
+        "code_range": "2012",
+        "tipo": "verdadero_falso",
+        "pregunta": "Los profesores pueden enseñar con libertad, dentro de los límites de la Constitución.",
+        "respuestaCorrecta": true
+      },
+      {
+        "id": "t2_013",
+        "code_range": "2013",
+        "tipo": "verdadero_falso",
+        "pregunta": "La Constitución reconoce unicamente los derechos fundamentales de los españoles.",
+        "respuestaCorrecta": false
+      },
+      {
+        "id": "t2_014",
+        "code_range": "2014",
+        "tipo": "verdadero_falso",
+        "pregunta": "En España existe la pena de muerte.",
+        "respuestaCorrecta": false
+      },
+      {
+        "id": "t2_015",
+        "code_range": "2015",
+        "tipo": "verdadero_falso",
+        "pregunta": "La ley limita el acceso de terceras personas a datos de carácter personal.",
+        "respuestaCorrecta": true
+      },
+      {
+        "id": "t2_016",
+        "code_range": "2016",
+        "tipo": "verdadero_falso",
+        "pregunta": "La libertad de prensa está limitada por el respeto al honor de las personas.",
+        "respuestaCorrecta": true
+      },
+      {
+        "id": "t2_017",
+        "code_range": "2017",
+        "tipo": "verdadero_falso",
+        "pregunta": "En España las causas de separación y divorcio están reguladas por la ley.",
+        "respuestaCorrecta": true
+      },
+      {
+        "id": "t2_018",
+        "code_range": "2018",
+        "tipo": "verdadero_falso",
+        "pregunta": "Todos los españoles pagan la misma cantidad de impuestos.",
+        "respuestaCorrecta": false
+      },
+      {
+        "id": "t2_019",
+        "code_range": "2019",
+        "tipo": "verdadero_falso",
+        "pregunta": "En España los hombres y las mujeres tienen los mismos derechos.",
+        "respuestaCorrecta": true
+      },
+      {
+        "id": "t2_020",
+        "code_range": "2020",
+        "tipo": "verdadero_falso",
+        "pregunta": "La enseñanza obligatoria consta de dos etapas: Educación Primaria y Educación Secundaria Obligatoria.",
+        "respuestaCorrecta": true
+      },
+      {
+        "id": "t2_021",
+        "code_range": "2021",
+        "tipo": "verdadero_falso",
+        "pregunta": "En España hay una religión oficial.",
+        "respuestaCorrecta": false
+      },
+      {
+        "id": "t2_022",
+        "code_range": "2022",
+        "tipo": "verdadero_falso",
+        "pregunta": "La atención sanitaria pública es gratuita.",
+        "respuestaCorrecta": true
+      },
+      {
+        "id": "t2_023",
+        "code_range": "2023",
+        "tipo": "verdadero_falso",
+        "pregunta": "Los poderes públicos deben promover la educación física y el deporte.",
+        "respuestaCorrecta": true
+      },
+      {
+        "id": "t2_024",
+        "code_range": "2024",
+        "tipo": "verdadero_falso",
+        "pregunta": "En España está reconocido el derecho de asociación.",
+        "respuestaCorrecta": true
+      },
+      {
+        "id": "t2_025",
+        "code_range": "2025",
+        "tipo": "verdadero_falso",
+        "pregunta": "En caso de huelga, es obligatorio por ley mantener unos servicios mínimos.",
+        "respuestaCorrecta": true
+      },
+      {
+        "id": "t2_026",
+        "code_range": "2026",
+        "tipo": "verdadero_falso",
+        "pregunta": "Los trabajadores tienen derecho a hacer huelga.",
+        "respuestaCorrecta": true
+      },
+      {
+        "id": "t2_027",
+        "code_range": "2027",
+        "tipo": "verdadero_falso",
+        "pregunta": "La libertad ideológica está garantizada solo en parte del territorio nacional.",
+        "respuestaCorrecta": false
+      },
+      {
+        "id": "t2_028",
+        "code_range": "2028",
+        "tipo": "verdadero_falso",
+        "pregunta": "Todos los ciudadanos tienen acceso al sistema de Seguridad Social público, excepto si están desempleados.",
+        "respuestaCorrecta": false
+      },
+      {
+        "id": "t2_029",
+        "code_range": "2029",
+        "tipo": "verdadero_falso",
+        "pregunta": "Todos tienen derecho a disfrutar de un medio ambiente adecuado para el desarrollo de la persona, así como el deber de conservarlo.",
+        "respuestaCorrecta": true
+      },
+      {
+        "id": "t2_030",
+        "code_range": "2030",
+        "tipo": "verdadero_falso",
+        "pregunta": "Todo el mundo tiene derecho a expresar su opinión.",
+        "respuestaCorrecta": true
+      },
+      {
+        "id": "t2_031",
+        "code_range": "2031",
+        "tipo": "verdadero_falso",
+        "pregunta": "La edad mínima para casarse en España es de 12 años.",
+        "respuestaCorrecta": false
+      },
+      {
+        "id": "t2_032",
+        "code_range": "2032",
+        "tipo": "verdadero_falso",
+        "pregunta": "La ley prohibe la discriminación por cualquiera circunstancia personal o social.",
+        "respuestaCorrecta": true
+      },
+      {
+        "id": "t2_033",
+        "code_range": "2033",
+        "tipo": "verdadero_falso",
+        "pregunta": "Los poderes públicos garantizan la defensa de los consumidores.",
+        "respuestaCorrecta": true
+      },
+      {
+        "id": "t2_034",
+        "code_range": "2034",
+        "tipo": "verdadero_falso",
+        "pregunta": "Según la Constitución, la administración de Justicia corresponde exclusivamente al Estado español.",
+        "respuestaCorrecta": true
+      },
+      {
+        "id": "t2_035",
+        "code_range": "2035",
+        "tipo": "verdadero_falso",
+        "pregunta": "Los españoles deben ayudar en los casos de catástrofe o calamidad pública .",
+        "respuestaCorrecta": true
+      },
+      {
+        "id": "t2_036",
+        "code_range": "2036",
+        "tipo": "verdadero_falso",
+        "pregunta": "En España los ciudadanos pueden elegir en qué ciudad quieren vivir.",
+        "respuestaCorrecta": true
+      },
+      {
+        "id": "t2_037",
+        "code_range": "3001",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Dónde están Cáseres y Badajoz?",
+        "opciones": [
+          "En el Principado de Asturias",
+          "En Andalucía",
+          "En Extremadura"
+        ],
+        "respuestaCorrecta": 2
+      },
+      {
+        "id": "t2_038",
+        "code_range": "3002",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Cuál es la capital de Principado de Asturias?",
+        "opciones": [
+          "Oviedo",
+          "Gijón",
+          "Avilés"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t2_039",
+        "code_range": "3003",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Dónde están las Islas Baleares?",
+        "opciones": [
+          "En el mar Cantábrico",
+          "En el mar Mediterráneo",
+          "En el océano Atlántico"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t2_040",
+        "code_range": "3004",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Cómo se llama la extensa llanura situada en el centro de la península ibérica?",
+        "opciones": [
+          "Meseta",
+          "Marisma",
+          "Cordillera"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t2_041",
+        "code_range": "3005",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Cuál es la montaña más alta de la península ibérica?",
+        "opciones": [
+          "El Mulhacén",
+          "El Aneto",
+          "El Teide"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t2_042",
+        "code_range": "3006",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿En qué comunidad autónoma están Guadalajara y Cuenca?",
+        "opciones": [
+          "En Castilla y León",
+          "En Castilla-La Mancha",
+          "En Cantabria"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t2_043",
+        "code_range": "3007",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿De qué comunidad autónoma es Mérida?",
+        "opciones": [
+          "De Valencia",
+          "De Cataluña",
+          "De Extremadura"
+        ],
+        "respuestaCorrecta": 2
+      },
+      {
+        "id": "t2_044",
+        "code_range": "3008",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Dónde está Almería?",
+        "opciones": [
+          "En Andalucía",
+          "En Canarias",
+          "En Aragón"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t2_045",
+        "code_range": "3009",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿La capital de la comunidad autónoma de Galicia?",
+        "opciones": [
+          "A Coruña",
+          "Vigo",
+          "Santiago de Compostela"
+        ],
+        "respuestaCorrecta": 2
+      },
+      {
+        "id": "t2_046",
+        "code_range": "3010",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Cuál de estos climas es propio de España?",
+        "opciones": [
+          "Polar",
+          "Mediteráneo",
+          "Desértico"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t2_047",
+        "code_range": "3011",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Dónde está el monte Aneto?",
+        "opciones": [
+          "En los pirineos",
+          "En el Sistema Central",
+          "En Sierra Nevada"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t2_048",
+        "code_range": "3012",
+        "tipo": "opcion_multiple",
+        "pregunta": "Tarragona está en...",
+        "opciones": [
+          "Cataluña",
+          "Galicia",
+          "Navarra"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t2_049",
+        "code_range": "3013",
+        "tipo": "opcion_multiple",
+        "pregunta": "España se divide en...",
+        "opciones": [
+          "departamentos y regiones",
+          "comunidades y ciudades autónomas",
+          "regiones autónoamas y distritos"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t2_050",
+        "code_range": "3014",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Cuál de estas comunidades autónomas tiene solo una provincia?",
+        "opciones": [
+          "La Rioja",
+          "Aragón",
+          "Galicia"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t2_051",
+        "code_range": "3015",
+        "tipo": "opcion_multiple",
+        "pregunta": "En el norte de Africa están Ceuta y...",
+        "opciones": [
+          "Almería",
+          "Melilla",
+          "Cádiz"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t2_052",
+        "code_range": "3016",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Cuál de estas comunidades autónomas tiene más de una provincia?",
+        "opciones": [
+          "Asturias",
+          "Madrid",
+          "Castilla-La Mancha"
+        ],
+        "respuestaCorrecta": 2
+      },
+      {
+        "id": "t2_053",
+        "code_range": "3017",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Cuál de estos ríos desemboca en el oceáno Atlántico?",
+        "opciones": [
+          "El Guadalquivir",
+          "El Manzanares",
+          "El Júcar"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t2_054",
+        "code_range": "3018",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Cuál de estas provincias forma parte de la comunidad de Castilla y León?",
+        "opciones": [
+          "Burgos",
+          "Huesca",
+          "Guadalajara"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t2_055",
+        "code_range": "3019",
+        "tipo": "opcion_multiple",
+        "pregunta": "Las temperaturas suaves con abundantes lluvias son propias del clima...",
+        "opciones": [
+          "continental",
+          "oceánico",
+          "subtropical"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t2_056",
+        "code_range": "3020",
+        "tipo": "opcion_multiple",
+        "pregunta": "Canarias tiene un clima...",
+        "opciones": [
+          "mediteraneo",
+          "oceánico",
+          "subtropical"
+        ],
+        "respuestaCorrecta": 2
+      },
+      {
+        "id": "t2_057",
+        "code_range": "3021",
+        "tipo": "opcion_multiple",
+        "pregunta": "El principal río que desemboca en el mar Mediterráneo es...",
+        "opciones": [
+          "Ebro",
+          "Duero",
+          "Tajo"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t2_058",
+        "code_range": "3022",
+        "tipo": "opcion_multiple",
+        "pregunta": "España está entre los países de Europa más...",
+        "opciones": [
+          "lluviosos",
+          "montañosos",
+          "fríos"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t2_059",
+        "code_range": "3023",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿En qué provincia está el parque nacional de Monfragüe?",
+        "opciones": [
+          "En Cáceres",
+          "En Murcia",
+          "En Ciudad Real"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t2_060",
+        "code_range": "3024",
+        "tipo": "opcion_multiple",
+        "pregunta": "Los picos de Europa están en...",
+        "opciones": [
+          "Andalucía",
+          "Cataluña",
+          "Asturias"
+        ],
+        "respuestaCorrecta": 2
+      },
+      {
+        "id": "t2_061",
+        "code_range": "4001",
+        "tipo": "opcion_multiple",
+        "pregunta": "Los personajes de la novela 'El Quijote' son...",
+        "opciones": [
+          "Don Juan",
+          "Sancho Panza",
+          "Doña Inés"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t2_062",
+        "code_range": "4002",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Cuál de las siguientes mujeres es una científica española reconocida mundialmente?",
+        "opciones": [
+          "Montserrat Caballé",
+          "Ana María Matute",
+          "Margarita Salas"
+        ],
+        "respuestaCorrecta": 2
+      },
+      {
+        "id": "t2_063",
+        "code_range": "4003",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Cómo se llama, en literatura, a los siglos XVI y XVII?",
+        "opciones": [
+          "Siglos de Oro",
+          "Siglos de Plata",
+          "Siglos de Platino"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t2_064",
+        "code_range": "4004",
+        "tipo": "opcion_multiple",
+        "pregunta": "María Zambrano, María Teresa León y Rosa Chacel son...",
+        "opciones": [
+          "pintoras",
+          "escritoras",
+          "deportistas"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t2_065",
+        "code_range": "4005",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Quién compuso 'El amor brujo'?",
+        "opciones": [
+          "Manuel de Falla",
+          "Isaac Albéniz",
+          "Joaquín Rodrigo"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t2_066",
+        "code_range": "4006",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Qué dulce es típico de la Navidad?",
+        "opciones": [
+          "El flan",
+          "El turrón",
+          "La coca"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t2_067",
+        "code_range": "4007",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Qué instrumento musical es típico del folclore español?",
+        "opciones": [
+          "El violín",
+          "El piano",
+          "La guitarra"
+        ],
+        "respuestaCorrecta": 2
+      },
+      {
+        "id": "t2_068",
+        "code_range": "4008",
+        "tipo": "opcion_multiple",
+        "pregunta": "Isabel Coixet es una...",
+        "opciones": [
+          "cantante pop",
+          "bailarina clásica",
+          "directora de cine"
+        ],
+        "respuestaCorrecta": 2
+      },
+      {
+        "id": "t2_069",
+        "code_range": "4009",
+        "tipo": "opcion_multiple",
+        "pregunta": "Una de las cantantes españolas más famosas actualmente es...",
+        "opciones": [
+          "Rosalía",
+          "Marisol",
+          "Lola Flores"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t2_070",
+        "code_range": "4010",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿En qué ciudad de España hay una mezquita que es Patrimonio de la Humanidad?",
+        "opciones": [
+          "Santiago de Compostela",
+          "Córdoba",
+          "Madrid"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t2_071",
+        "code_range": "4011",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿En qué ciudad de España se encuentra la Alhambra, que es Patrimonio de la Humanidad?",
+        "opciones": [
+          "En Sevilla",
+          "En Córdoba",
+          "En Granada"
+        ],
+        "respuestaCorrecta": 2
+      },
+      {
+        "id": "t2_072",
+        "code_range": "4012",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Dónde está la Sagrada Familia, el monumento de Gaudí?",
+        "opciones": [
+          "En Barcelona",
+          "En Granada",
+          "En Madrid"
+        ],
+          "respuestaCorrecta": 0
+      },
+      {
+        "id": "t2_073",
+        "code_range": "4013",
+        "tipo": "opcion_multiple",
+        "pregunta": "Pablo Picasso fue un...",
+        "opciones": [
+          "pintor",
+          "músico",
+          "escritor"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t2_074",
+        "code_range": "4014",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Cómo se llama la mayor institución pública que investiga en España?",
+        "opciones": [
+          "Real Academia Española",
+          "Consejo Superior de Investigaciones Científicas",
+          "La Sociedad General de Autores"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t2_075",
+        "code_range": "4015",
+        "tipo": "opcion_multiple",
+        "pregunta": "Paco de Lucía fue un...",
+        "opciones": [
+          "pintor",
+          "guitarrista",
+          "científico"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t2_076",
+        "code_range": "4016",
+        "tipo": "opcion_multiple",
+        "pregunta": "Cuál de estas manifestaciones folclóricas es patriminio cultural inmaterial de la Humanidad?",
+        "opciones": [
+          "El flamenco",
+          "La jota",
+          "La Sardana"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t2_077",
+        "code_range": "4017",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Cuál es la moneda común en muchos países de la Unión Europea?",
+        "opciones": [
+          "El euro",
+          "El dólar",
+          "El peso"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t2_078",
+        "code_range": "4018",
+        "tipo": "opcion_multiple",
+        "pregunta": "La fiesta de la Tomatina se celebra en...",
+        "opciones": [
+          "Mérida",
+          "Buñol",
+          "Santiago de Compostela"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t2_079",
+        "code_range": "4019",
+        "tipo": "opcion_multiple",
+        "pregunta": "La Feria del Libro se celebra en toda España, normalmente en...",
+        "opciones": [
+          "invierno",
+          "primavera",
+          "verano"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t2_080",
+        "code_range": "4020",
+        "tipo": "opcion_multiple",
+        "pregunta": "La Liga y la Copa del Rey son competiciones de...",
+        "opciones": [
+          "natación",
+          "atletismo",
+          "fútbol"
+        ],
+        "respuestaCorrecta": 2
+      },
+      {
+        "id": "t2_081",
+        "code_range": "4021",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Quién ha recibido el Premio Nobel de Literatura?",
+        "opciones": [
+          "María Zambrano",
+          "Pablo Picasso",
+          "Vicente Aleixandre"
+        ],
+        "respuestaCorrecta": 2
+      },
+      {
+        "id": "t2_082",
+        "code_range": "4022",
+        "tipo": "opcion_multiple",
+        "pregunta": "Las chirigonas de Cádiz son típicas de...",
+        "opciones": [
+          "La semana santa",
+          "Los carnavales",
+          "Las verbenas de verano"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t2_083",
+        "code_range": "4023",
+        "tipo": "opcion_multiple",
+        "pregunta": "Daniel Molina, Susana Rodriguez y Sara Pérez son...",
+        "opciones": [
+          "Campeones paraolímpicos",
+          "Músicos famosos",
+          "Artistas de cine"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t2_084",
+        "code_range": "4024",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Qué toman los españoles la noche del 31 de diciembre para celebrar el cambio de año?",
+        "opciones": [
+          "Lentajas",
+          "Uvas",
+          "Aceitunas"
+        ],
+          "respuestaCorrecta": 1
+      },
+      {
+        "id": "t2_085",
+        "code_range": "4025",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Dónde está el Museo del Prado?",
+        "opciones": [
+          "En Madrid",
+          "En Bilbao",
+          "En Sevilla"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t2_086",
+        "code_range": "4026",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Dónde se celebra un famoso festival de cine?",
+        "opciones": [
+          "En San Sebastián",
+          "En Cuenca",
+          "En Vigo"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t2_087",
+        "code_range": "4027",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Qué escritora española escribe en otra lengua oficial de España?",
+        "opciones": [
+          "Mercè Rodoreda",
+          "Almudena Grandes",
+          "Ana María Matute"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t2_088",
+        "code_range": "4028",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Qué 3 culturas convivieron en la España medieval?",
+        "opciones": [
+          "La cristiana, la judía y la musulmana",
+          "La fenicia, la judía y la musulmana",
+          "La griega, la cristiana y la judía"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t2_089",
+        "code_range": "4029",
+        "tipo": "opcion_multiple",
+        "pregunta": "El 6 de diciembre se celebra en España",
+        "opciones": [
+          "el Día de la Constitución",
+          "la llegada de Colón a América",
+          "el Día del Libro"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t2_090",
+        "code_range": "4030",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Dónde se encuentran las Cuevas de Altamira que son Patrimonio de la Humanidad?",
+        "opciones": [
+          "En Cataluña",
+          "En Aragón",
+          "En Cantabria"
+        ],
+        "respuestaCorrecta": 2
+      },
+      {
+        "id": "t2_091",
+        "code_range": "4031",
+        "tipo": "opcion_multiple",
+        "pregunta": "La Transición española a la democracia comienza en...",
+        "opciones": [
+          "1936",
+          "1975",
+          "1982"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t2_092",
+        "code_range": "4032",
+        "tipo": "opcion_multiple",
+        "pregunta": "El premio Cervantes se otorga a...",
+        "opciones": [
+          "actores",
+          "escritores",
+          "pintores"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t2_093",
+        "code_range": "4033",
+        "tipo": "opcion_multiple",
+        "pregunta": "Los premios Goya están relacionados con...",
+        "opciones": [
+          "el cine",
+          "la literatura",
+          "la pintura"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t2_094",
+        "code_range": "4034",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Qué premios promueven en España valores científicos, culturales y humanísticos?",
+        "opciones": [
+          "Los Premios Cervantes",
+          "Los Premios Princesa de Asturias",
+          "Los Premios Goya"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t2_095",
+        "code_range": "4035",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Cuándo fueron los Juegos Olímpicos de Barcelona?",
+        "opciones": [
+          "1992",
+          "1996",
+          "2004"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t2_096",
+        "code_range": "4036",
+        "tipo": "opcion_multiple",
+        "pregunta": "El escritor Miguel de Cervantes nació en...",
+        "opciones": [
+          "La Mancha",
+          "Madrid",
+          "Alcalá de Henares"
+        ],
+          "respuestaCorrecta": 2
+      }
+    ]
+  },
+  "tarea3": {
+    "nombre": "Organización territorial del Estado",
+    "preguntas": [
+      {
+        "id": "t3_001",
+        "code_range": "5001",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Quién hace el DNI?",
+        "opciones": [
+          "La Policía Nacional",
+          "La Guardia Civil",
+          "La Policía Local"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t3_002",
+        "code_range": "5002",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Cuál es el documento que certifica el lugar de residencia del titular?",
+        "opciones": [
+          "El certificado de empadronamiento",
+          "La partida de nacimiento",
+          "El carné de conducir"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t3_003",
+        "code_range": "5003",
+        "tipo": "opcion_multiple",
+        "pregunta": "Para hacer el DNI debes acudir a...",
+        "opciones": [
+          "A comisaría de policía",
+          "El Registro Civil",
+          "El Ayuntamiento"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t3_004",
+        "code_range": "5004",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Cuál es la edad mínima para conducir?",
+        "opciones": [
+          "16",
+          "18",
+          "20"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t3_005",
+        "code_range": "5005",
+        "tipo": "opcion_multiple",
+        "pregunta": "El carné de conducir se hace en...",
+        "opciones": [
+          "La dirección general de tráfico (DGT)",
+          "la Policía Nacional",
+          "El registro civil"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t3_006",
+        "code_range": "5006",
+        "tipo": "opcion_multiple",
+        "pregunta": "Para sacar el carné de conducir hay que aprobar...",
+        "opciones": [
+          "El examen teórico",
+          "El examen práctico",
+          "Uno teórico y otro práctico"
+        ],
+        "respuestaCorrecta": 2
+      },
+      {
+        "id": "t3_007",
+        "code_range": "5007",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Dónde se tramita el libro de familia?",
+        "opciones": [
+          "En el registro civil",
+          "En la seguridad social",
+          "En las comisarías de policía"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t3_008",
+        "code_range": "5008",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Cuál de estos canales de tv es autonómico?",
+        "opciones": [
+          "Telecinco",
+          "Nova",
+          "Canal sur"
+        ],
+        "respuestaCorrecta": 2
+      },
+      {
+        "id": "t3_009",
+        "code_range": "5009",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Cuánto dura el permiso de maternidad o paternidad?",
+        "opciones": [
+          "12 semanas",
+          "16 semanas",
+          "22 semanas"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t3_010",
+        "code_range": "5010",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Cuál es la tasa máxima de alcohol en sangre permitida para conductores, en gramos por litro?",
+        "opciones": [
+          "0,5",
+          "0,7",
+          "0,9"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t3_011",
+        "code_range": "5011",
+        "tipo": "opcion_multiple",
+        "pregunta": "Las viviendas de protección oficial...",
+        "opciones": [
+          "tienen un precio limitado",
+          "son para los funcionarios",
+          "tienen sistema de vigilancia"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t3_012",
+        "code_range": "5012",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Qué comunidad autónoma es conocida por la calidad de su aceite de Oliva?",
+        "opciones": [
+          "Cantabría",
+          "Andalucía",
+          "La Rioja"
+        ],
+          "respuestaCorrecta": 1
+      },
+      {
+        "id": "t3_013",
+        "code_range": "5013",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Cómo se llama la revisión que deben pasar obligatoriamente los coches?",
+        "opciones": [
+          "IBI (Impuesto sobre Bienes Inmuebles)",
+          "ITP (Inspección Técnica de Vehículos)",
+          "ITE (Inspección Técnica de Edificios)"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t3_014",
+        "code_range": "5014",
+        "tipo": "opcion_multiple",
+        "pregunta": "El aperitivo que acompaña a la bebida en bares y restaurantes se llama...",
+        "opciones": [
+          "tapas",
+          "bocadillo",
+          "primer plato"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t3_015",
+        "code_range": "5015",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Dónde se tramita la tarjeta sanitaria?",
+        "opciones": [
+          "En la comisaría de policía",
+          "En el centro de salud",
+          "En el Ministerio de Sanidad"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t3_016",
+        "code_range": "5016",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Con cuántos hijos una familia es numerosa?",
+        "opciones": [
+          "1",
+          "2",
+          "3"
+        ],
+        "respuestaCorrecta": 2
+      },
+      {
+        "id": "t3_017",
+        "code_range": "5017",
+        "tipo": "opcion_multiple",
+        "pregunta": "En España está permitido el matrimonio...",
+        "opciones": [
+          "solo entre personas del mismo sexo",
+          "entre personas del mismo sexo y del sexo opuesto",
+          "solo entre personas de sexo opuesto"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t3_018",
+        "code_range": "5018",
+        "tipo": "opcion_multiple",
+        "pregunta": "Los propietarios de perros deben registrarlos en...",
+        "opciones": [
+          "el ministerio de justicia",
+          "la comisaría de policía",
+          "el ayuntamiento"
+        ],
+        "respuestaCorrecta": 2
+      },
+      {
+        "id": "t3_019",
+        "code_range": "5019",
+        "tipo": "opcion_multiple",
+        "pregunta": "Los principales ingredientes de la tortilla española son huevos y...",
+        "opciones": [
+          "pimientos",
+          "patatas",
+          "tomates"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t3_020",
+        "code_range": "5020",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Quién es un cocinero famoso dentro y fuera de España?",
+        "opciones": [
+          "José Andrés",
+          "Rafael Nadal",
+          "Josep Carreras"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t3_021",
+        "code_range": "5021",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Cuál de estos canales de tv es público?",
+        "opciones": [
+          "Tele5",
+          "La 1",
+          "Antena 3"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t3_022",
+        "code_range": "5022",
+        "tipo": "opcion_multiple",
+        "pregunta": "En una conunidad de vecinos, una de las normas es...",
+        "opciones": [
+          "abrir la puerta al cartero",
+          "no molestar con ruido",
+          "limpiar los espacios comunes"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t3_023",
+        "code_range": "5023",
+        "tipo": "opcion_multiple",
+        "pregunta": "La sangría es una bebida compuesta por refresco, vino y...",
+        "opciones": [
+          "fruta",
+          "té",
+          "agua"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t3_024",
+        "code_range": "5024",
+        "tipo": "opcion_multiple",
+        "pregunta": "La sidra es una bebida típica de...",
+        "opciones": [
+          "Asturias",
+          "Valencia",
+          "Canarias"
+        ],
+          "respuestaCorrecta": 0
+      },
+      {
+        "id": "t3_025",
+        "code_range": "5025",
+        "tipo": "opcion_multiple",
+        "pregunta": "Los españoles tienen dos apellidos, el primero es...",
+        "opciones": [
+          "obligatoriamente el de la madre",
+          "obligatoriamente el del padre",
+          "puede ser el de la madre o el del padre"
+        ],
+        "respuestaCorrecta": 2
+      },
+      {
+        "id": "t3_026",
+        "code_range": "5026",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Cuándo es la fiesta Nacional de España?",
+        "opciones": [
+          "12 de octubre",
+          "6 de diciembre",
+          "15 de agosto"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t3_027",
+        "code_range": "5027",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Cuál es el horario habitual de los hipermercados y centros comerciales?",
+        "opciones": [
+          "de 9 a 17",
+          "de 10 a 22",
+          "de 8 a 23"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t3_028",
+        "code_range": "5028",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Dónde se hace el pasaporte?",
+        "opciones": [
+          "En el registro civil",
+          "En una comisaría de policía",
+          "En el Ayuntamiento"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t3_029",
+        "code_range": "5029",
+        "tipo": "opcion_multiple",
+        "pregunta": "El Ministerio de Igualdad es el encargado de luchar contra la violencia de género y la...",
+        "opciones": [
+          "separación",
+          "discriminación",
+          "solidaridad"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t3_030",
+        "code_range": "5030",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Cuál de estas regiones es conocida por sus vinos con denominación de origen?",
+        "opciones": [
+          "Ribera de Duero",
+          "Pirineos",
+          "La Vera"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t3_031",
+        "code_range": "5031",
+        "tipo": "opcion_multiple",
+        "pregunta": "El DNI se hace...",
+        "opciones": [
+          "por internet",
+          "en persona",
+          "por teléfono"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t3_032",
+        "code_range": "5032",
+        "tipo": "opcion_multiple",
+        "pregunta": "El horario de Canarias, con respecto a la península, es de...",
+        "opciones": [
+          "dos horas menos",
+          "una hora menos",
+          "una hora más"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t3_033",
+        "code_range": "5033",
+        "tipo": "opcion_multiple",
+        "pregunta": "Para acceder a la universidad se debe superar una prueba de evaluación llamada...",
+        "opciones": [
+          "ESAU",
+          "ECAU",
+          "EBAU"
+        ],
+        "respuestaCorrecta": 2
+      },
+      {
+        "id": "t3_034",
+        "code_range": "5034",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Cuál de estos productos necesita importar España de otros países?",
+        "opciones": [
+          "Petróleo",
+          "Aceite de oliva",
+          "Medicamentos"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t3_035",
+        "code_range": "5035",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Qué tipo de impuesto tienen que pagar los ciudadanos en España?",
+        "opciones": [
+          "impuestos directos como el IRPF",
+          "impuestos indirectos como el IVA",
+          "impuestos directos e indirectos"
+        ],
+        "respuestaCorrecta": 2
+      },
+      {
+        "id": "t3_036",
+        "code_range": "5036",
+        "tipo": "opcion_multiple",
+        "pregunta": "Los adultos sin Bachillerato pueden estudiar en la Universidad haciendo una prueba especial a partir de los...",
+        "opciones": [
+          "18 años",
+          "23 años",
+          "25 años"
+        ],
+          "respuestaCorrecta": 2
+      },
+      {
+        "id": "t3_037",
+        "code_range": "5037",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Dónde puede encontrarse la siguiente norma: <<Dejar salir antes de entrar>>?",
+        "opciones": [
+          "En el transporte público",
+          "En parques y jardines",
+          "En instalaciones deportivas"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t3_038",
+        "code_range": "5038",
+        "tipo": "opcion_multiple",
+        "pregunta": "El Bachillerato en España...",
+        "opciones": [
+          "es obligatorio",
+          "se compone de dos cursos académicos",
+          "es la enseñanza a alumnos de 14 a 16 años"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t3_039",
+        "code_range": "5039",
+        "tipo": "opcion_multiple",
+        "pregunta": "El impuesto sobre el Valor Añadido (IVA) forma parte de los...",
+        "opciones": [
+          "impuestos indirectos",
+          "impuestos sobre la renta ",
+          "impuestos sobre sociedades"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t3_040",
+        "code_range": "5040",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Qué número reciben los trabajadores al comenzar su primero empleo?",
+        "opciones": [
+          "El de la seguridad social",
+          "El del pasaporte",
+          "El número de servicio"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t3_041",
+        "code_range": "5041",
+        "tipo": "opcion_multiple",
+        "pregunta": "Los colegios públicos...",
+        "opciones": [
+          "pueden decidir su número de plazas.",
+          "pueden contratar los profesores que quieran",
+          "son gratuitos"
+        ],
+        "respuestaCorrecta": 2
+      },
+      {
+        "id": "t3_042",
+        "code_range": "5042",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Cuál de estos puertos es uno de los principales de España?",
+        "opciones": [
+          "Tenerife",
+          "Alicante",
+          "Algeciras"
+        ],
+        "respuestaCorrecta": 2
+      },
+      {
+        "id": "t3_043",
+        "code_range": "5043",
+        "tipo": "opcion_multiple",
+        "pregunta": "Un colegio concertado es un colegio privado que...",
+        "opciones": [
+          "recibe dinero de la Administración",
+          "financian los padres de los alumnos",
+          "recibe dinero de los bancos"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t3_044",
+        "code_range": "5044",
+        "tipo": "opcion_multiple",
+        "pregunta": "España exporta productos principalmente a paises...",
+        "opciones": [
+          "de Hispanoamérica",
+          "de la Unión Europea",
+          "del Norte de África"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t3_045",
+        "code_range": "5045",
+        "tipo": "opcion_multiple",
+        "pregunta": "Las bibliotecas públicas son gratuitas para...",
+        "opciones": [
+          "todos",
+          "los parados",
+          "los niños"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t3_046",
+        "code_range": "5046",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Cuál de estos productos exporta España más que importa?",
+        "opciones": [
+          "Gas",
+          "Ropa",
+          "Calzado"
+        ],
+        "respuestaCorrecta": 2
+      },
+      {
+        "id": "t3_047",
+        "code_range": "5047",
+        "tipo": "opcion_multiple",
+        "pregunta": "Una persona mayor de 18 años puede obtener el título de Graduado en Educación Secundaria Obligatoria en...",
+        "opciones": [
+          "un centro de educación de personas adultas",
+          "un centro de enseñanza primaria",
+          "una universidad"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t3_048",
+        "code_range": "5048",
+        "tipo": "opcion_multiple",
+        "pregunta": "La formación profesional...",
+        "opciones": [
+          "es para mayores de 25 años",
+          "puede ser de grado medio o superior",
+          "es obligatoria"
+        ],
+          "respuestaCorrecta": 1
+      },
+      {
+        "id": "t3_049",
+        "code_range": "5049",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Adónde vamos para ver al médico de familia o al pediatra?",
+        "opciones": [
+          "Al hospital",
+          "Al centro de salud",
+          "A la farmacia"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t3_050",
+        "code_range": "5050",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Para cuántos años vale la tarjeta sanitaria europea?",
+        "opciones": [
+          "para 1 año",
+          "para 2 años",
+          "para 10 años"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t3_051",
+        "code_range": "5051",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿A qué hora se cena normalmente en España?",
+        "opciones": [
+          "a las 18",
+          "a las 20",
+          "a las 21 o 22"
+        ],
+        "respuestaCorrecta": 2
+      },
+      {
+        "id": "t3_052",
+        "code_range": "5052",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Cuál es el número de teléfono único para cualquier emergencia?",
+        "opciones": [
+          "060",
+          "112",
+          "911"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t3_053",
+        "code_range": "5053",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Cuál es un periódico deportivo?",
+        "opciones": [
+          "ABC",
+          "As",
+          "Cinco días"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t3_054",
+        "code_range": "5054",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Dónde se venden sellos y tabacos?",
+        "opciones": [
+          "En el quiosco",
+          "En la farmacia",
+          "En el estanco"
+        ],
+        "respuestaCorrecta": 2
+      },
+      {
+        "id": "t3_055",
+        "code_range": "5055",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Cómo se llama el tren español de alta velocidad?",
+        "opciones": [
+          "El AVE",
+          "El TGV",
+          "El Eurostar"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t3_056",
+        "code_range": "5056",
+        "tipo": "opcion_multiple",
+        "pregunta": "La organización que trabaja para conseguir la integración de las personas con discapacidad visual es...",
+        "opciones": [
+          "ONCE",
+          "Unicef",
+          "Cáritas"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t3_057",
+        "code_range": "5057",
+        "tipo": "opcion_multiple",
+        "pregunta": "El camino de Santiago es...",
+        "opciones": [
+          "Patrimonio de la Humanidad",
+          "una vía de ferrocarril",
+          "una ruta para excursionistas"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t3_058",
+        "code_range": "5058",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Cuál es el canal de tv estatal que transmite noticias de actualidad nacional e internacional continuamente?",
+        "opciones": [
+          "Teledeportes",
+          "La 1",
+          "Canal 24 horas"
+        ],
+        "respuestaCorrecta": 2
+      },
+      {
+        "id": "t3_059",
+        "code_range": "5059",
+        "tipo": "opcion_multiple",
+        "pregunta": "El teléfono gratuito para las victimas de violencia de género es...",
+        "opciones": [
+          "016",
+          "112",
+          "091"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t3_060",
+        "code_range": "5060",
+        "tipo": "opcion_multiple",
+        "pregunta": "En España, la red de trenes puede ser de larga distancia, de media distancia y...",
+        "opciones": [
+          "de cercanías",
+          "rural",
+          "transnacional"
+        ],
+          "respuestaCorrecta": 0
+      },
+      {
+        "id": "t3_061",
+        "code_range": "5061",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Qué está prohibido hacer en la puerta de un hospital o colegio?",
+        "opciones": [
+          "Fumar",
+          "Comer",
+          "Beber"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t3_062",
+        "code_range": "5062",
+        "tipo": "opcion_multiple",
+        "pregunta": "Cuando compramos 250 graoms de un alimento estamos comprando...",
+        "opciones": [
+          "medio kilo",
+          "un cuarto de kilo",
+          "un tercio de kilo"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t3_063",
+        "code_range": "5063",
+        "tipo": "opcion_multiple",
+        "pregunta": "Si compramos una botella de agua de 750 ml, compramos una botella de...",
+        "opciones": [
+          "3/4 de litro",
+          "1/2 de litro",
+          "un litro"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t3_064",
+        "code_range": "5064",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Dónde se compran las medicinas con receta?",
+        "opciones": [
+          "En el hospital",
+          "En el centro de salud",
+          "En la farmacia"
+        ],
+        "respuestaCorrecta": 2
+      },
+      {
+        "id": "t3_065",
+        "code_range": "5065",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Cuál de estas recomendaciones podemos encontrar en un parque?",
+        "opciones": [
+          "No pisar el césped",
+          "Se recomienda pagar el billete con el dinero justo",
+          "Respetar las normas sobre equipaje"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t3_066",
+        "code_range": "5066",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Cuál de las siguientes cosas es obligatoria para el propietario de un coche?",
+        "opciones": [
+          "El garaje",
+          "El seguro",
+          "La alarma"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t3_067",
+        "code_range": "5067",
+        "tipo": "opcion_multiple",
+        "pregunta": "El aeropuerto Adolfo Suárez está en...",
+        "opciones": [
+          "Madrid",
+          "Barcelona",
+          "Bilbao"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t3_068",
+        "code_range": "5068",
+        "tipo": "opcion_multiple",
+        "pregunta": "En un coche es obligatorio el uso del cinturón de seguridad...",
+        "opciones": [
+          "solo en el asiento del conductor",
+          "en los asientos delanteros",
+          "en todos los asientos"
+        ],
+        "respuestaCorrecta": 2
+      },
+      {
+        "id": "t3_069",
+        "code_range": "5069",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Cuál es el límite de velocidad en autopistas?",
+        "opciones": [
+          "90 km/h",
+          "120 km/h",
+          "150 km/h"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t3_070",
+        "code_range": "5070",
+        "tipo": "opcion_multiple",
+        "pregunta": "Ceder el asiento a las personas con movilidad redicida es una norma que encontramos indicada en...",
+        "opciones": [
+          "el transporte público",
+          "las bibliotecas",
+          "los museos"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t3_071",
+        "code_range": "5071",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿En qué caso se retira el permiso de conducir?",
+        "opciones": [
+          "Por accidentes graves",
+          "Por la pérdida de los puntos",
+          "Por exceso de velocidad"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t3_072",
+        "code_range": "5072",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Qué significa RENFE?",
+        "opciones": [
+          "Red Nacional de Fondos Europeos",
+          "Red Nacional de Ferrocarriles Españoles",
+          "Red Nacional de Fundaciones Estatales"
+        ],
+          "respuestaCorrecta": 1
+      },
+      {
+        "id": "t3_073",
+        "code_range": "5073",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Los españoles necesitan el pasaporte para viajar a...?",
+        "opciones": [
+          "Italia",
+          "China",
+          "Alemania"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t3_074",
+        "code_range": "5074",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Cuál es la edad mínima para trabajar en España?",
+        "opciones": [
+          "16",
+          "18",
+          "21"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t3_075",
+        "code_range": "5075",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Cuál es el sector de mayor peso en la economía española?",
+        "opciones": [
+          "Agricultura",
+          "Servicios",
+          "Construcción"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t3_076",
+        "code_range": "5076",
+        "tipo": "opcion_multiple",
+        "pregunta": "España es innovadora en el sector de...",
+        "opciones": [
+          "ingeniería aeroespacial",
+          "energías renovables",
+          "energía nuclear"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t3_077",
+        "code_range": "5077",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Cómo se llama la ley laboral más importante de España?",
+        "opciones": [
+          "La Constitución",
+          "El Estatuto de los Trabajadores",
+          "El Servicio Público de Empleo Estatal"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t3_078",
+        "code_range": "5078",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Cuál de estos establecimiento está abierto 24 horas si es necesario?",
+        "opciones": [
+          "Farmacia",
+          "Pescadería",
+          "Librería"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t3_079",
+        "code_range": "5079",
+        "tipo": "opcion_multiple",
+        "pregunta": "La educación infantil en España...",
+        "opciones": [
+          "es obligatoria",
+          "tiene dos ciclos",
+          "empieza a los 4 años"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t3_080",
+        "code_range": "5080",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Cuándo empieza el calendario escolar?",
+        "opciones": [
+          "Agosto",
+          "Septiembre",
+          "Octubre"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t3_081",
+        "code_range": "5081",
+        "tipo": "opcion_multiple",
+        "pregunta": "Las escuelas Oficiales de Idiomas...",
+        "opciones": [
+          "son centros de enseñanza privada",
+          "son para mayores de 16 años",
+          "dependen del Instituto Cervantes"
+        ],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": "t3_082",
+        "code_range": "5082",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Cómo se llama el documento oficial que recoge las fechas de todos los contratos de trabajo de una persona?",
+        "opciones": [
+          "Informe de vida laboral",
+          "Recibo de finiquito",
+          "Certificado de profesionalidad"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t3_083",
+        "code_range": "5083",
+        "tipo": "opcion_multiple",
+        "pregunta": "Los convenios colectivos de una empresa son los que se firman con los representantes de los trabajadores sobre...",
+        "opciones": [
+          "Las condiciones laborales",
+          "El futuro de la empresa",
+          "La relación con los clientes"
+        ],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": "t3_084",
+        "code_range": "5084",
+        "tipo": "opcion_multiple",
+        "pregunta": "¿Cuál de estas comunidades autónomas tiene el PIB por habitante más alto?",
+        "opciones": [
+          "Navarra",
+          "Galicia",
+          "Andalucía"
+        ],
+        "respuestaCorrecta": 0
+      }
+    ]
+  }
+} 
