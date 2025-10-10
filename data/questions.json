@@ -22,7 +22,7 @@
         "opciones": [
           "Constitución",
           "Ley básica",
-          "Ordenamiento escencial"
+          "Ordenamiento esencial"
         ],
         "respuestaCorrecta": 0
       },
@@ -33,7 +33,7 @@
         "pregunta": "Según la Constitución española, la soberanía nacional reside en...",
         "opciones": [
           "El pueblo español",
-          "El congreso de los diputados",
+          "El Congreso de los Diputados",
           "El Gobierno del Estado"
         ],
         "respuestaCorrecta": 0
@@ -78,11 +78,11 @@
         "id": "t1_007",
         "code_range": "1007",
         "tipo": "opcion_multiple",
-        "pregunta": "¿Cúal de estas fuerzas de seguridad es de ámbito autónomo?",
+        "pregunta": "¿Cuál de estas fuerzas de seguridad es de ámbito autónomo?",
         "opciones": [
-          "Policía local.",
-          "La Guardia Civil.",
-          "Policía Foral de Navarra."
+          "Policía Local",
+          "La Guardia Civil",
+          "Policía Foral de Navarra"
         ],
         "respuestaCorrecta": 2
       },
@@ -258,7 +258,7 @@
         "id": "t1_022",
         "code_range": "1022",
         "tipo": "opcion_multiple",
-        "pregunta": "¿Qué hay en la Islas Baleares, en vez de diputaciones?",
+        "pregunta": "¿Qué hay en las Islas Baleares, en vez de diputaciones?",
         "opciones": [
           "Cabildos",
           "Consejos Insulares",
@@ -274,7 +274,7 @@
         "opciones": [
           "Sevilla",
           "Barcelona",
-          "Saragossa"
+          "Zaragoza"
         ],
         "respuestaCorrecta": 1
       },
@@ -366,7 +366,7 @@
         "id": "t1_031",
         "code_range": "1031",
         "tipo": "opcion_multiple",
-        "pregunta": "en las elecciones generales se vota a...",
+        "pregunta": "En las elecciones generales se vota a...",
         "opciones": [
           "Diputados y senadores",
           "Ministros y ministras",
@@ -476,9 +476,9 @@
         "tipo": "opcion_multiple",
         "pregunta": "¿Cuál de los siguientes cuerpos forman parte de las Fuerzas Armadas?",
         "opciones": [
-          "La Policia Foral",
+          "La Policía Foral",
           "La Guardia Civil",
-          "El Ejercito del Aire"
+          "El Ejército del Aire"
         ],
         "respuestaCorrecta": 2
       },
@@ -573,8 +573,8 @@
         "pregunta": "¿Qué organismo oficial atiende las quejas de los ciudadanos por el mal funcionamiento de las administraciones?",
         "opciones": [
           "La Oficina de Atención al Consumidor",
-          "La Policia Nacional",
-          "El defensor del pueblo"
+          "La Policía Nacional",
+          "El Defensor del Pueblo"
         ],
         "respuestaCorrecta": 2
       },
@@ -656,7 +656,7 @@
         "tipo": "opcion_multiple",
         "pregunta": "El Gobierno está formado por el presidente, uno o más vicepresidentes y...",
         "opciones": [
-          "concelos",
+          "concejos",
           "ministros",
           "gobernadores"
         ],
@@ -678,11 +678,11 @@
         "id": "t1_057",
         "code_range": "1057",
         "tipo": "opcion_multiple",
-        "pregunta": "el Tribunal de Cuentas depende de...",
+        "pregunta": "El Tribunal de Cuentas depende de...",
         "opciones": [
           "La Presidencia del Gobierno",
           "Las Cortes Generales",
-          "El ministerio de Hacienda"
+          "El Ministerio de Hacienda"
         ],
         "respuestaCorrecta": 1
       },
@@ -786,7 +786,7 @@
         "id": "t1_066",
         "code_range": "1066",
         "tipo": "opcion_multiple",
-        "pregunta": "El Instituto Etxepare tiene como misión la difusión de...",
+        "pregunta": "El Instituto Etxepare tiene como misión la difusión del...",
         "opciones": [
           "euskera y la cultura vasca",
           "bable y la cultura cántabra",
@@ -810,7 +810,7 @@
         "id": "t1_068",
         "code_range": "1068",
         "tipo": "opcion_multiple",
-        "pregunta": "¿La Secretaria Xeral de Política Lingüística difunde y promueve la lengua y la cultura...",
+        "pregunta": "La Secretaría Xeral de Política Lingüística difunde y promueve la lengua y la cultura...",
         "opciones": [
           "vascas",
           "catalanas",
@@ -896,7 +896,7 @@
         "tipo": "opcion_multiple",
         "pregunta": "La defensa de la integridad territorial de España corresponde a...",
         "opciones": [
-          "la Policia Nacional y la Guardia Civil",
+          "la Policía Nacional y la Guardia Civil",
           "las Fuerzas Armadas",
           "la Policía Nacional y las policías autonómicas"
         ],
@@ -922,7 +922,7 @@
         "opciones": [
           "la Policía Nacional",
           "la Guardia Civil",
-          "las Policía Local"
+          "la Policía Local"
         ],
         "respuestaCorrecta": 1
       },
@@ -934,7 +934,7 @@
         "opciones": [
           "la Policía Nacional",
           "la Guardia Civil",
-          "las Policía Local"
+          "la Policía Local"
         ],
         "respuestaCorrecta": 0
       },
@@ -946,7 +946,7 @@
         "opciones": [
           "la Policía Nacional",
           "la Guardia Civil",
-          "las Policía Local"
+          "la Policía Local"
         ],
         "respuestaCorrecta": 2
       },
@@ -954,7 +954,7 @@
         "id": "t1_080",
         "code_range": "1080",
         "tipo": "opcion_multiple",
-        "pregunta": "¿Cómo se llama la policia autonómica de Cataluña?",
+        "pregunta": "¿Cómo se llama la policía autonómica de Cataluña?",
         "opciones": [
           "Guardia Civil",
           "Ertzaintza",
@@ -966,7 +966,7 @@
         "id": "t1_081",
         "code_range": "1081",
         "tipo": "opcion_multiple",
-        "pregunta": "¿Cómo se llama la policia autonómica del País Vasco?",
+        "pregunta": "¿Cómo se llama la policía autonómica del País Vasco?",
         "opciones": [
           "Guardia Civil",
           "Ertzaintza",
@@ -1005,7 +1005,7 @@
         "pregunta": "¿Quién puede presentar una queja al Defensor del Pueblo?",
         "opciones": [
           "Solo los ciudadanos legalmente residentes",
-          "Solos los españoles mayores de 18 años",
+          "Solo los españoles mayores de 18 años",
           "Todos los ciudadanos, españoles o extranjeros"
         ],
         "respuestaCorrecta": 2
@@ -1122,7 +1122,7 @@
         "id": "t1_094",
         "code_range": "1094",
         "tipo": "opcion_multiple",
-        "pregunta": "¿Dónde tiene lugar la envestidura del Presidente del Gobierno?",
+        "pregunta": "¿Dónde tiene lugar la investidura del Presidente del Gobierno?",
         "opciones": [
           "En el Palacio de la Moncloa",
           "En el Senado",
@@ -1149,7 +1149,7 @@
         "pregunta": "¿Quién es el representante del Estado en una Comunidad Autónoma?",
         "opciones": [
           "El Presidente de la Comunidad Autónoma",
-          "El delegado del Gobierno",
+          "El Delegado del Gobierno",
           "El Presidente de la Asamblea Autonómica"
         ],
         "respuestaCorrecta": 1
@@ -1218,7 +1218,7 @@
         "id": "t1_102",
         "code_range": "1102",
         "tipo": "opcion_multiple",
-        "pregunta": "En materias como nacionalidad, inmigracion, emigración o extranjería solo tiene competencia...",
+        "pregunta": "En materias como nacionalidad, inmigración, emigración o extranjería solo tiene competencia...",
         "opciones": [
           "el Estado",
           "las comunidades autónomas",
@@ -1266,11 +1266,11 @@
         "id": "t1_106",
         "code_range": "1106",
         "tipo": "opcion_multiple",
-        "pregunta": "¿Quienes forman el Gobierno de las comunidades autónomas?",
+        "pregunta": "¿Quiénes forman el Gobierno de las comunidades autónomas?",
         "opciones": [
           "El presidente y los ministros",
           "El alcalde y los concejales",
-          "El presidente y los concejeros"
+          "El presidente y los consejeros"
         ],
         "respuestaCorrecta": 2
       },
@@ -1316,7 +1316,7 @@
         "tipo": "opcion_multiple",
         "pregunta": "El idioma español también se llama...",
         "opciones": [
-          "aragones",
+          "aragonés",
           "castellano",
           "leonés"
         ],
@@ -1329,7 +1329,7 @@
         "pregunta": "¿A quiénes se elige en las elecciones al Parlamento Europeo?",
         "opciones": [
           "A los ministros europeos",
-          "A los consejoros delegados",
+          "A los consejeros delegados",
           "A los eurodiputados"
         ],
         "respuestaCorrecta": 2
@@ -1465,7 +1465,7 @@
         "id": "t2_003",
         "code_range": "2003",
         "tipo": "verdadero_falso",
-        "pregunta": "Los jóvenes tienen derecho a participar libremente en el desarollo político del país",
+        "pregunta": "Los jóvenes tienen derecho a participar libremente en el desarrollo político del país",
         "respuestaCorrecta": true
       },
       {
@@ -1507,14 +1507,14 @@
         "id": "t2_009",
         "code_range": "2009",
         "tipo": "verdadero_falso",
-        "pregunta": "La policia puede entrar en cualquier casa sin resolución judicial en cualquier momento",
+        "pregunta": "La policía puede entrar en cualquier casa sin resolución judicial en cualquier momento",
         "respuestaCorrecta": false
       },
       {
         "id": "t2_010",
         "code_range": "2010",
         "tipo": "verdadero_falso",
-        "pregunta": "se garantiza el secreto de las comunicaciones de los españoles, salvo resolución judicial",
+        "pregunta": "Se garantiza el secreto de las comunicaciones de los españoles, salvo resolución judicial",
         "respuestaCorrecta": true
       },
       {
@@ -1535,7 +1535,7 @@
         "id": "t2_013",
         "code_range": "2013",
         "tipo": "verdadero_falso",
-        "pregunta": "La Constitución reconoce unicamente los derechos fundamentales de los españoles.",
+        "pregunta": "La Constitución reconoce únicamente los derechos fundamentales de los españoles.",
         "respuestaCorrecta": false
       },
       {
@@ -1703,7 +1703,7 @@
         "id": "t2_037",
         "code_range": "3001",
         "tipo": "opcion_multiple",
-        "pregunta": "¿Dónde están Cáseres y Badajoz?",
+        "pregunta": "¿Dónde están Cáceres y Badajoz?",
         "opciones": [
           "En el Principado de Asturias",
           "En Andalucía",
@@ -1715,7 +1715,7 @@
         "id": "t2_038",
         "code_range": "3002",
         "tipo": "opcion_multiple",
-        "pregunta": "¿Cuál es la capital de Principado de Asturias?",
+        "pregunta": "¿Cuál es la capital del Principado de Asturias?",
         "opciones": [
           "Oviedo",
           "Gijón",
@@ -1799,7 +1799,7 @@
         "id": "t2_045",
         "code_range": "3009",
         "tipo": "opcion_multiple",
-        "pregunta": "¿La capital de la comunidad autónoma de Galicia?",
+        "pregunta": "¿Cuál es la capital de la comunidad autónoma de Galicia?",
         "opciones": [
           "A Coruña",
           "Vigo",
@@ -1825,7 +1825,7 @@
         "tipo": "opcion_multiple",
         "pregunta": "¿Dónde está el monte Aneto?",
         "opciones": [
-          "En los pirineos",
+          "En los Pirineos",
           "En el Sistema Central",
           "En Sierra Nevada"
         ],
@@ -1851,7 +1851,7 @@
         "opciones": [
           "departamentos y regiones",
           "comunidades y ciudades autónomas",
-          "regiones autónoamas y distritos"
+          "regiones autónomas y distritos"
         ],
         "respuestaCorrecta": 1
       },
@@ -1871,7 +1871,7 @@
         "id": "t2_051",
         "code_range": "3015",
         "tipo": "opcion_multiple",
-        "pregunta": "En el norte de Africa están Ceuta y...",
+        "pregunta": "En el norte de África están Ceuta y...",
         "opciones": [
           "Almería",
           "Melilla",
@@ -1895,7 +1895,7 @@
         "id": "t2_053",
         "code_range": "3017",
         "tipo": "opcion_multiple",
-        "pregunta": "¿Cuál de estos ríos desemboca en el oceáno Atlántico?",
+        "pregunta": "¿Cuál de estos ríos desemboca en el océano Atlántico?",
         "opciones": [
           "El Guadalquivir",
           "El Manzanares",
@@ -1933,7 +1933,7 @@
         "tipo": "opcion_multiple",
         "pregunta": "Canarias tiene un clima...",
         "opciones": [
-          "mediteraneo",
+          "mediterráneo",
           "oceánico",
           "subtropical"
         ],
@@ -2171,7 +2171,7 @@
         "id": "t2_076",
         "code_range": "4016",
         "tipo": "opcion_multiple",
-        "pregunta": "Cuál de estas manifestaciones folclóricas es patriminio cultural inmaterial de la Humanidad?",
+        "pregunta": "¿Cuál de estas manifestaciones folclóricas es patrimonio cultural inmaterial de la Humanidad?",
         "opciones": [
           "El flamenco",
           "La jota",
@@ -2269,7 +2269,7 @@
         "tipo": "opcion_multiple",
         "pregunta": "¿Qué toman los españoles la noche del 31 de diciembre para celebrar el cambio de año?",
         "opciones": [
-          "Lentajas",
+          "Lentejas",
           "Uvas",
           "Aceitunas"
         ],
@@ -2454,7 +2454,7 @@
         "tipo": "opcion_multiple",
         "pregunta": "Para hacer el DNI debes acudir a...",
         "opciones": [
-          "A comisaría de policía",
+          "A la comisaría de policía",
           "El Registro Civil",
           "El Ayuntamiento"
         ],
@@ -2478,9 +2478,9 @@
         "tipo": "opcion_multiple",
         "pregunta": "El carné de conducir se hace en...",
         "opciones": [
-          "La dirección general de tráfico (DGT)",
-          "la Policía Nacional",
-          "El registro civil"
+          "La Dirección General de Tráfico (DGT)",
+          "La Policía Nacional",
+          "El Registro Civil"
         ],
         "respuestaCorrecta": 0
       },
@@ -2502,8 +2502,8 @@
         "tipo": "opcion_multiple",
         "pregunta": "¿Dónde se tramita el libro de familia?",
         "opciones": [
-          "En el registro civil",
-          "En la seguridad social",
+          "En el Registro Civil",
+          "En la Seguridad Social",
           "En las comisarías de policía"
         ],
         "respuestaCorrecta": 0
@@ -2516,7 +2516,7 @@
         "opciones": [
           "Telecinco",
           "Nova",
-          "Canal sur"
+          "Canal Sur"
         ],
         "respuestaCorrecta": 2
       },
@@ -2562,7 +2562,7 @@
         "tipo": "opcion_multiple",
         "pregunta": "¿Qué comunidad autónoma es conocida por la calidad de su aceite de Oliva?",
         "opciones": [
-          "Cantabría",
+          "Cantabria",
           "Andalucía",
           "La Rioja"
         ],
@@ -2634,7 +2634,7 @@
         "tipo": "opcion_multiple",
         "pregunta": "Los propietarios de perros deben registrarlos en...",
         "opciones": [
-          "el ministerio de justicia",
+          "el Ministerio de Justicia",
           "la comisaría de policía",
           "el ayuntamiento"
         ],
@@ -2680,7 +2680,7 @@
         "id": "t3_022",
         "code_range": "5022",
         "tipo": "opcion_multiple",
-        "pregunta": "En una conunidad de vecinos, una de las normas es...",
+        "pregunta": "En una comunidad de vecinos, una de las normas es...",
         "opciones": [
           "abrir la puerta al cartero",
           "no molestar con ruido",
@@ -2754,7 +2754,7 @@
         "tipo": "opcion_multiple",
         "pregunta": "¿Dónde se hace el pasaporte?",
         "opciones": [
-          "En el registro civil",
+          "En el Registro Civil",
           "En una comisaría de policía",
           "En el Ayuntamiento"
         ],
@@ -2944,7 +2944,7 @@
         "id": "t3_044",
         "code_range": "5044",
         "tipo": "opcion_multiple",
-        "pregunta": "España exporta productos principalmente a paises...",
+        "pregunta": "España exporta productos principalmente a países...",
         "opciones": [
           "de Hispanoamérica",
           "de la Unión Europea",
@@ -3160,7 +3160,7 @@
         "id": "t3_062",
         "code_range": "5062",
         "tipo": "opcion_multiple",
-        "pregunta": "Cuando compramos 250 graoms de un alimento estamos comprando...",
+        "pregunta": "Cuando compramos 250 gramos de un alimento estamos comprando...",
         "opciones": [
           "medio kilo",
           "un cuarto de kilo",
@@ -3256,7 +3256,7 @@
         "id": "t3_070",
         "code_range": "5070",
         "tipo": "opcion_multiple",
-        "pregunta": "Ceder el asiento a las personas con movilidad redicida es una norma que encontramos indicada en...",
+        "pregunta": "Ceder el asiento a las personas con movilidad reducida es una norma que encontramos indicada en...",
         "opciones": [
           "el transporte público",
           "las bibliotecas",
@@ -3352,7 +3352,7 @@
         "id": "t3_078",
         "code_range": "5078",
         "tipo": "opcion_multiple",
-        "pregunta": "¿Cuál de estos establecimiento está abierto 24 horas si es necesario?",
+        "pregunta": "¿Cuál de estos establecimientos está abierto 24 horas si es necesario?",
         "opciones": [
           "Farmacia",
           "Pescadería",
