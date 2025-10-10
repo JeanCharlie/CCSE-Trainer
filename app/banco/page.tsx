@@ -78,22 +78,24 @@ export default function BancoPage() {
       {/* Header */}
       <div className="bg-white shadow-sm border-b">
         <div className="container mx-auto px-4 py-4">
-          <div className="flex items-center justify-between">
+          <div className="flex flex-col sm:flex-row items-center justify-between gap-3">
             <button
               onClick={() => router.push('/')}
-              className="flex items-center text-gray-600 hover:text-gray-900 transition-colors"
+              className="flex items-center text-gray-600 hover:text-gray-900 transition-colors self-start sm:self-auto"
             >
               <ArrowLeftIcon className="w-5 h-5 mr-1" />
-              Volver al inicio
+              Volver
             </button>
-            <div className="text-center">
-              <h1 className="text-2xl font-bold text-gray-900 flex items-center justify-center">
-                <BookOpenIcon className="w-6 h-6 mr-2" />
+            <div className="text-center flex-1">
+              <h1 className="text-xl sm:text-2xl font-bold text-gray-900 flex items-center justify-center">
+                <BookOpenIcon className="w-5 h-5 sm:w-6 sm:h-6 mr-2" />
                 Banco de Preguntas
               </h1>
-              <p className="text-sm text-gray-600">Todas las preguntas organizadas por tarea</p>
+              <p className="text-xs sm:text-sm text-gray-600 mt-1">
+                Todas las preguntas organizadas por tarea
+              </p>
             </div>
-            <div className="w-32"></div>
+            <div className="hidden sm:block w-20"></div>
           </div>
         </div>
       </div>
@@ -102,28 +104,28 @@ export default function BancoPage() {
         {/* Estadísticas */}
         <Card className="mb-6">
           <div className="text-center mb-4">
-            <h2 className="text-xl font-semibold text-gray-900 mb-2">
+            <h2 className="text-lg sm:text-xl font-semibold text-gray-900 mb-2">
               Total de Preguntas Disponibles
             </h2>
-            <div className="text-4xl font-bold text-blue-600">
+            <div className="text-3xl sm:text-4xl font-bold text-blue-600">
               {todasLasPreguntas.length}
             </div>
           </div>
-          <div className="grid md:grid-cols-3 gap-4">
-            <div className="text-center p-3 bg-blue-50 rounded-lg">
-              <div className="text-2xl font-bold text-blue-600">{totalT1}</div>
-              <div className="text-sm text-gray-600">Tarea 1</div>
-              <div className="text-xs text-gray-500">Gobierno y legislación</div>
+          <div className="grid grid-cols-3 gap-2 sm:gap-4">
+            <div className="text-center p-2 sm:p-3 bg-blue-50 rounded-lg">
+              <div className="text-xl sm:text-2xl font-bold text-blue-600">{totalT1}</div>
+              <div className="text-xs sm:text-sm text-gray-600">Tarea 1</div>
+              <div className="text-[10px] sm:text-xs text-gray-500 hidden sm:block">Gobierno y legislación</div>
             </div>
-            <div className="text-center p-3 bg-green-50 rounded-lg">
-              <div className="text-2xl font-bold text-green-600">{totalT2}</div>
-              <div className="text-sm text-gray-600">Tarea 2</div>
-              <div className="text-xs text-gray-500">Derechos y deberes</div>
+            <div className="text-center p-2 sm:p-3 bg-green-50 rounded-lg">
+              <div className="text-xl sm:text-2xl font-bold text-green-600">{totalT2}</div>
+              <div className="text-xs sm:text-sm text-gray-600">Tarea 2</div>
+              <div className="text-[10px] sm:text-xs text-gray-500 hidden sm:block">Derechos y deberes</div>
             </div>
-            <div className="text-center p-3 bg-purple-50 rounded-lg">
-              <div className="text-2xl font-bold text-purple-600">{totalT3}</div>
-              <div className="text-sm text-gray-600">Tarea 3</div>
-              <div className="text-xs text-gray-500">Organización territorial</div>
+            <div className="text-center p-2 sm:p-3 bg-purple-50 rounded-lg">
+              <div className="text-xl sm:text-2xl font-bold text-purple-600">{totalT3}</div>
+              <div className="text-xs sm:text-sm text-gray-600">Tarea 3</div>
+              <div className="text-[10px] sm:text-xs text-gray-500 hidden sm:block">Organización territorial</div>
             </div>
           </div>
         </Card>
@@ -131,53 +133,57 @@ export default function BancoPage() {
         {/* Filtros */}
         <Card className="mb-6">
           <div className="flex items-center mb-4">
-            <FunnelIcon className="w-5 h-5 mr-2 text-gray-600" />
-            <h3 className="text-lg font-semibold text-gray-900">Filtros</h3>
+            <FunnelIcon className="w-4 h-4 sm:w-5 sm:h-5 mr-2 text-gray-600" />
+            <h3 className="text-base sm:text-lg font-semibold text-gray-900">Filtros</h3>
           </div>
           
           {/* Filtro por Tarea */}
           <div className="mb-4">
             <p className="text-sm font-medium text-gray-700 mb-2">Por Tarea:</p>
-            <div className="flex flex-wrap gap-2">
+            <div className="grid grid-cols-2 sm:flex sm:flex-wrap gap-2">
               <button
                 onClick={() => setFiltroTarea('todas')}
-                className={`px-4 py-2 rounded-lg font-medium transition-all ${
+                className={`px-3 sm:px-4 py-2 rounded-lg font-medium text-sm sm:text-base transition-all ${
                   filtroTarea === 'todas'
                     ? 'bg-blue-600 text-white shadow-md'
                     : 'bg-gray-100 text-gray-700 hover:bg-gray-200'
                 }`}
               >
-                Todas ({todasLasPreguntas.length})
+                <span className="hidden sm:inline">Todas ({todasLasPreguntas.length})</span>
+                <span className="sm:hidden">Todas</span>
               </button>
               <button
                 onClick={() => setFiltroTarea('tarea1')}
-                className={`px-4 py-2 rounded-lg font-medium transition-all ${
+                className={`px-3 sm:px-4 py-2 rounded-lg font-medium text-sm sm:text-base transition-all ${
                   filtroTarea === 'tarea1'
                     ? 'bg-blue-600 text-white shadow-md'
                     : 'bg-blue-50 text-blue-700 hover:bg-blue-100'
                 }`}
               >
-                Tarea 1 ({totalT1})
+                <span className="hidden sm:inline">Tarea 1 ({totalT1})</span>
+                <span className="sm:hidden">T1</span>
               </button>
               <button
                 onClick={() => setFiltroTarea('tarea2')}
-                className={`px-4 py-2 rounded-lg font-medium transition-all ${
+                className={`px-3 sm:px-4 py-2 rounded-lg font-medium text-sm sm:text-base transition-all ${
                   filtroTarea === 'tarea2'
                     ? 'bg-green-600 text-white shadow-md'
                     : 'bg-green-50 text-green-700 hover:bg-green-100'
                 }`}
               >
-                Tarea 2 ({totalT2})
+                <span className="hidden sm:inline">Tarea 2 ({totalT2})</span>
+                <span className="sm:hidden">T2</span>
               </button>
               <button
                 onClick={() => setFiltroTarea('tarea3')}
-                className={`px-4 py-2 rounded-lg font-medium transition-all ${
+                className={`px-3 sm:px-4 py-2 rounded-lg font-medium text-sm sm:text-base transition-all ${
                   filtroTarea === 'tarea3'
                     ? 'bg-purple-600 text-white shadow-md'
                     : 'bg-purple-50 text-purple-700 hover:bg-purple-100'
                 }`}
               >
-                Tarea 3 ({totalT3})
+                <span className="hidden sm:inline">Tarea 3 ({totalT3})</span>
+                <span className="sm:hidden">T3</span>
               </button>
             </div>
           </div>
@@ -185,10 +191,10 @@ export default function BancoPage() {
           {/* Filtro por Tipo */}
           <div className="mb-4">
             <p className="text-sm font-medium text-gray-700 mb-2">Por Tipo:</p>
-            <div className="flex flex-wrap gap-2">
+            <div className="grid grid-cols-3 sm:flex sm:flex-wrap gap-2">
               <button
                 onClick={() => setFiltroTipo('todos')}
-                className={`px-4 py-2 rounded-lg font-medium transition-all ${
+                className={`px-3 sm:px-4 py-2 rounded-lg font-medium text-sm sm:text-base transition-all ${
                   filtroTipo === 'todos'
                     ? 'bg-gray-700 text-white shadow-md'
                     : 'bg-gray-100 text-gray-700 hover:bg-gray-200'
@@ -198,23 +204,25 @@ export default function BancoPage() {
               </button>
               <button
                 onClick={() => setFiltroTipo('opcion_multiple')}
-                className={`px-4 py-2 rounded-lg font-medium transition-all ${
+                className={`px-3 sm:px-4 py-2 rounded-lg font-medium text-sm sm:text-base transition-all ${
                   filtroTipo === 'opcion_multiple'
                     ? 'bg-indigo-600 text-white shadow-md'
                     : 'bg-indigo-50 text-indigo-700 hover:bg-indigo-100'
                 }`}
               >
-                Opción Múltiple
+                <span className="hidden sm:inline">Opción Múltiple</span>
+                <span className="sm:hidden">Opción M.</span>
               </button>
               <button
                 onClick={() => setFiltroTipo('verdadero_falso')}
-                className={`px-4 py-2 rounded-lg font-medium transition-all ${
+                className={`px-3 sm:px-4 py-2 rounded-lg font-medium text-sm sm:text-base transition-all ${
                   filtroTipo === 'verdadero_falso'
                     ? 'bg-purple-600 text-white shadow-md'
                     : 'bg-purple-50 text-purple-700 hover:bg-purple-100'
                 }`}
               >
-                Verdadero/Falso
+                <span className="hidden sm:inline">Verdadero/Falso</span>
+                <span className="sm:hidden">V/F</span>
               </button>
             </div>
           </div>
@@ -223,17 +231,17 @@ export default function BancoPage() {
           <div className="pt-4 border-t border-gray-200">
             <button
               onClick={toggleTodasRespuestas}
-              className="inline-flex items-center px-4 py-2 bg-yellow-600 text-white rounded-lg hover:bg-yellow-700 font-medium transition-all"
+              className="w-full sm:w-auto inline-flex items-center justify-center px-4 py-2 bg-yellow-600 text-white rounded-lg hover:bg-yellow-700 font-medium transition-all"
             >
               {mostrarTodasRespuestas ? (
                 <>
                   <EyeSlashIcon className="w-5 h-5 mr-2" />
-                  Ocultar Todas las Respuestas
+                  Ocultar Todas
                 </>
               ) : (
                 <>
                   <EyeIcon className="w-5 h-5 mr-2" />
-                  Mostrar Todas las Respuestas
+                  Mostrar Todas
                 </>
               )}
             </button>
@@ -256,8 +264,9 @@ export default function BancoPage() {
             return (
               <Card key={pregunta.id} className="hover:shadow-xl transition-shadow">
                 {/* Header de la pregunta */}
-                <div className="flex items-start justify-between mb-3">
-                  <div className="flex items-center gap-2">
+                <div className="mb-4">
+                  {/* Número y badges - Responsive */}
+                  <div className="flex flex-wrap items-center gap-2 mb-3">
                     <span className="text-lg font-bold text-gray-700">
                       #{numeroGlobal}
                     </span>
@@ -265,17 +274,17 @@ export default function BancoPage() {
                       variant={pregunta.tipo === 'opcion_multiple' ? 'primary' : 'info'}
                       size="sm"
                     >
-                      {pregunta.tipo === 'opcion_multiple' ? 'Opción Múltiple' : 'Verdadero/Falso'}
+                      {pregunta.tipo === 'opcion_multiple' ? 'Opción Múltiple' : 'V/F'}
                     </Badge>
                     <Badge variant="default" size="sm">
                       {obtenerNombreTarea(pregunta)}
                     </Badge>
                   </div>
                   
-                  {/* Botón para ver respuesta */}
+                  {/* Botón para ver respuesta - Full width en móvil */}
                   <button
                     onClick={() => toggleRespuesta(pregunta.id)}
-                    className={`flex items-center px-3 py-1.5 rounded-lg font-medium text-sm transition-all ${
+                    className={`w-full sm:w-auto flex items-center justify-center px-4 py-2 rounded-lg font-medium text-sm transition-all ${
                       mostrarRespuesta
                         ? 'bg-green-600 text-white hover:bg-green-700'
                         : 'bg-gray-200 text-gray-700 hover:bg-gray-300'
@@ -283,12 +292,12 @@ export default function BancoPage() {
                   >
                     {mostrarRespuesta ? (
                       <>
-                        <EyeSlashIcon className="w-4 h-4 mr-1" />
-                        Ocultar
+                        <EyeSlashIcon className="w-4 h-4 mr-2" />
+                        Ocultar Respuesta
                       </>
                     ) : (
                       <>
-                        <EyeIcon className="w-4 h-4 mr-1" />
+                        <EyeIcon className="w-4 h-4 mr-2" />
                         Ver Respuesta
                       </>
                     )}
