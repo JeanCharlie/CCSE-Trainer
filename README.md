@@ -13,6 +13,7 @@
 ### 🎯 Modos de Práctica
 - **🎓 Modo Examen**: Prueba completa de 25 preguntas con tiempo límite de 45 minutos
 - **🃏 Modo Estudio**: Tarjetas de memoria interactivas sin presión de tiempo
+- **📚 Banco de Preguntas**: Explora todas las preguntas organizadas por tarea con respuestas
 - **📄 Generación de PDF**: Descarga pruebas en PDF para estudiar offline
 
 ### 📊 Sistema Completo de Estadísticas
@@ -82,6 +83,9 @@ npm run reset            # Reset completo (reinstalar dependencias)
 ccse-trainer/
 │
 ├── app/                          # Páginas y rutas (Next.js App Router)
+│   ├── banco/                   # Banco de preguntas completo
+│   │   ├── page.tsx
+│   │   └── metadata.ts
 │   ├── estudio/                 # Modo estudio con tarjetas
 │   │   ├── page.tsx
 │   │   └── metadata.ts

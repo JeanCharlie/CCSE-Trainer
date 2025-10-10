@@ -48,6 +48,7 @@ export const ROUTES = {
   ESTUDIO: '/estudio',
   REVISION: '/revision',
   RESULTADO: '/resultado',
+  BANCO: '/banco',
 } as const;
 
 // Mensajes de la aplicación

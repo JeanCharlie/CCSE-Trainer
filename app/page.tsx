@@ -5,7 +5,7 @@ import { useRouter } from 'next/navigation';
 import { useCCSEStore } from '../store/useCCSEStore';
 import { generarPruebaAleatoria, obtenerInformacionTareas } from '../utils/questionUtils';
 import { generarPDFPrueba } from '../utils/pdfGenerator';
-import { PlayIcon, ChartBarIcon, AcademicCapIcon, DocumentArrowDownIcon } from '@heroicons/react/24/outline';
+import { PlayIcon, ChartBarIcon, AcademicCapIcon, DocumentArrowDownIcon, BookOpenIcon } from '@heroicons/react/24/outline';
 import { Footer } from '../components';
 
 export default function Home() {
@@ -161,7 +161,7 @@ export default function Home() {
           <h2 className="text-2xl font-semibold text-gray-900 mb-6 text-center">
             Elige tu modo de práctica
           </h2>
-          <div className="grid md:grid-cols-2 gap-6">
+          <div className="grid md:grid-cols-3 gap-6">
             {/* Modo Examen */}
             <div className="border-2 border-blue-200 rounded-xl p-6 hover:border-blue-400 transition-all hover:shadow-lg">
               <div className="text-center mb-4">
@@ -213,6 +213,28 @@ export default function Home() {
               >
                 <AcademicCapIcon className="w-5 h-5 mr-2" />
                 Estudiar con Tarjetas
+              </button>
+            </div>
+
+            {/* Banco de Preguntas */}
+            <div className="border-2 border-indigo-200 rounded-xl p-6 hover:border-indigo-400 transition-all hover:shadow-lg">
+              <div className="text-center mb-4">
+                <div className="inline-flex items-center justify-center w-16 h-16 bg-indigo-100 rounded-full mb-3">
+                  <BookOpenIcon className="w-8 h-8 text-indigo-600" />
+                </div>
+                <h3 className="text-xl font-bold text-gray-900 mb-2">
+                  📚 Banco de Preguntas
+                </h3>
+                <p className="text-sm text-gray-600 mb-4">
+                  Explora todas las preguntas organizadas por tarea. Revisa y aprende a tu ritmo
+                </p>
+              </div>
+              <button
+                onClick={() => router.push('/banco')}
+                className="w-full inline-flex items-center justify-center px-6 py-3 bg-indigo-600 text-white font-semibold rounded-lg shadow-md hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2 transition-all duration-200"
+              >
+                <BookOpenIcon className="w-5 h-5 mr-2" />
+                Ver Todas las Preguntas
               </button>
             </div>
           </div>
