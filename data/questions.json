@@ -1700,7 +1700,7 @@
         "respuestaCorrecta": true
       },
       {
-        "id": "t2_037",
+        "id": "t3_001",
         "code_range": "3001",
         "tipo": "opcion_multiple",
         "pregunta": "¿Dónde están Cáceres y Badajoz?",
@@ -1712,7 +1712,7 @@
         "respuestaCorrecta": 2
       },
       {
-        "id": "t2_038",
+        "id": "t3_002",
         "code_range": "3002",
         "tipo": "opcion_multiple",
         "pregunta": "¿Cuál es la capital del Principado de Asturias?",
@@ -1724,7 +1724,7 @@
         "respuestaCorrecta": 0
       },
       {
-        "id": "t2_039",
+        "id": "t3_003",
         "code_range": "3003",
         "tipo": "opcion_multiple",
         "pregunta": "¿Dónde están las Islas Baleares?",
@@ -1736,7 +1736,7 @@
         "respuestaCorrecta": 1
       },
       {
-        "id": "t2_040",
+        "id": "t3_004",
         "code_range": "3004",
         "tipo": "opcion_multiple",
         "pregunta": "¿Cómo se llama la extensa llanura situada en el centro de la península ibérica?",
@@ -1748,7 +1748,7 @@
         "respuestaCorrecta": 0
       },
       {
-        "id": "t2_041",
+        "id": "t3_005",
         "code_range": "3005",
         "tipo": "opcion_multiple",
         "pregunta": "¿Cuál es la montaña más alta de la península ibérica?",
@@ -1760,7 +1760,7 @@
         "respuestaCorrecta": 0
       },
       {
-        "id": "t2_042",
+        "id": "t3_006",
         "code_range": "3006",
         "tipo": "opcion_multiple",
         "pregunta": "¿En qué comunidad autónoma están Guadalajara y Cuenca?",
@@ -1772,7 +1772,7 @@
         "respuestaCorrecta": 1
       },
       {
-        "id": "t2_043",
+        "id": "t3_007",
         "code_range": "3007",
         "tipo": "opcion_multiple",
         "pregunta": "¿De qué comunidad autónoma es Mérida?",
@@ -1784,7 +1784,7 @@
         "respuestaCorrecta": 2
       },
       {
-        "id": "t2_044",
+        "id": "t3_008",
         "code_range": "3008",
         "tipo": "opcion_multiple",
         "pregunta": "¿Dónde está Almería?",
@@ -1796,7 +1796,7 @@
         "respuestaCorrecta": 0
       },
       {
-        "id": "t2_045",
+        "id": "t3_009",
         "code_range": "3009",
         "tipo": "opcion_multiple",
         "pregunta": "¿Cuál es la capital de la comunidad autónoma de Galicia?",
@@ -1808,7 +1808,7 @@
         "respuestaCorrecta": 2
       },
       {
-        "id": "t2_046",
+        "id": "t3_010",
         "code_range": "3010",
         "tipo": "opcion_multiple",
         "pregunta": "¿Cuál de estos climas es propio de España?",
@@ -1820,7 +1820,7 @@
         "respuestaCorrecta": 1
       },
       {
-        "id": "t2_047",
+        "id": "t3_011",
         "code_range": "3011",
         "tipo": "opcion_multiple",
         "pregunta": "¿Dónde está el monte Aneto?",
@@ -1832,7 +1832,7 @@
         "respuestaCorrecta": 0
       },
       {
-        "id": "t2_048",
+        "id": "t3_012",
         "code_range": "3012",
         "tipo": "opcion_multiple",
         "pregunta": "Tarragona está en...",
@@ -1844,7 +1844,7 @@
         "respuestaCorrecta": 0
       },
       {
-        "id": "t2_049",
+        "id": "t3_013",
         "code_range": "3013",
         "tipo": "opcion_multiple",
         "pregunta": "España se divide en...",
@@ -1856,7 +1856,7 @@
         "respuestaCorrecta": 1
       },
       {
-        "id": "t2_050",
+        "id": "t3_014",
         "code_range": "3014",
         "tipo": "opcion_multiple",
         "pregunta": "¿Cuál de estas comunidades autónomas tiene solo una provincia?",
@@ -1868,7 +1868,7 @@
         "respuestaCorrecta": 0
       },
       {
-        "id": "t2_051",
+        "id": "t3_015",
         "code_range": "3015",
         "tipo": "opcion_multiple",
         "pregunta": "En el norte de África están Ceuta y...",
@@ -1880,7 +1880,7 @@
         "respuestaCorrecta": 1
       },
       {
-        "id": "t2_052",
+        "id": "t3_016",
         "code_range": "3016",
         "tipo": "opcion_multiple",
         "pregunta": "¿Cuál de estas comunidades autónomas tiene más de una provincia?",
@@ -1892,7 +1892,7 @@
         "respuestaCorrecta": 2
       },
       {
-        "id": "t2_053",
+        "id": "t3_017",
         "code_range": "3017",
         "tipo": "opcion_multiple",
         "pregunta": "¿Cuál de estos ríos desemboca en el océano Atlántico?",
@@ -1904,7 +1904,7 @@
         "respuestaCorrecta": 0
       },
       {
-        "id": "t2_054",
+        "id": "t3_018",
         "code_range": "3018",
         "tipo": "opcion_multiple",
         "pregunta": "¿Cuál de estas provincias forma parte de la comunidad de Castilla y León?",
@@ -1916,7 +1916,7 @@
         "respuestaCorrecta": 0
       },
       {
-        "id": "t2_055",
+        "id": "t3_019",
         "code_range": "3019",
         "tipo": "opcion_multiple",
         "pregunta": "Las temperaturas suaves con abundantes lluvias son propias del clima...",
@@ -1928,7 +1928,7 @@
         "respuestaCorrecta": 1
       },
       {
-        "id": "t2_056",
+        "id": "t3_020",
         "code_range": "3020",
         "tipo": "opcion_multiple",
         "pregunta": "Canarias tiene un clima...",
@@ -1940,7 +1940,7 @@
         "respuestaCorrecta": 2
       },
       {
-        "id": "t2_057",
+        "id": "t3_021",
         "code_range": "3021",
         "tipo": "opcion_multiple",
         "pregunta": "El principal río que desemboca en el mar Mediterráneo es...",
@@ -1952,7 +1952,7 @@
         "respuestaCorrecta": 0
       },
       {
-        "id": "t2_058",
+        "id": "t3_022",
         "code_range": "3022",
         "tipo": "opcion_multiple",
         "pregunta": "España está entre los países de Europa más...",
@@ -1964,7 +1964,7 @@
         "respuestaCorrecta": 1
       },
       {
-        "id": "t2_059",
+        "id": "t3_023",
         "code_range": "3023",
         "tipo": "opcion_multiple",
         "pregunta": "¿En qué provincia está el parque nacional de Monfragüe?",
@@ -1976,7 +1976,7 @@
         "respuestaCorrecta": 0
       },
       {
-        "id": "t2_060",
+        "id": "t3_024",
         "code_range": "3024",
         "tipo": "opcion_multiple",
         "pregunta": "Los picos de Europa están en...",
@@ -1988,7 +1988,7 @@
         "respuestaCorrecta": 2
       },
       {
-        "id": "t2_061",
+        "id": "t4_001",
         "code_range": "4001",
         "tipo": "opcion_multiple",
         "pregunta": "Los personajes de la novela 'El Quijote' son...",
@@ -2000,7 +2000,7 @@
         "respuestaCorrecta": 1
       },
       {
-        "id": "t2_062",
+        "id": "t4_002",
         "code_range": "4002",
         "tipo": "opcion_multiple",
         "pregunta": "¿Cuál de las siguientes mujeres es una científica española reconocida mundialmente?",
@@ -2012,7 +2012,7 @@
         "respuestaCorrecta": 2
       },
       {
-        "id": "t2_063",
+        "id": "t4_003",
         "code_range": "4003",
         "tipo": "opcion_multiple",
         "pregunta": "¿Cómo se llama, en literatura, a los siglos XVI y XVII?",
@@ -2024,7 +2024,7 @@
         "respuestaCorrecta": 0
       },
       {
-        "id": "t2_064",
+        "id": "t4_004",
         "code_range": "4004",
         "tipo": "opcion_multiple",
         "pregunta": "María Zambrano, María Teresa León y Rosa Chacel son...",
@@ -2036,7 +2036,7 @@
         "respuestaCorrecta": 1
       },
       {
-        "id": "t2_065",
+        "id": "t4_005",
         "code_range": "4005",
         "tipo": "opcion_multiple",
         "pregunta": "¿Quién compuso 'El amor brujo'?",
@@ -2048,7 +2048,7 @@
         "respuestaCorrecta": 0
       },
       {
-        "id": "t2_066",
+        "id": "t4_006",
         "code_range": "4006",
         "tipo": "opcion_multiple",
         "pregunta": "¿Qué dulce es típico de la Navidad?",
@@ -2060,7 +2060,7 @@
         "respuestaCorrecta": 1
       },
       {
-        "id": "t2_067",
+        "id": "t4_007",
         "code_range": "4007",
         "tipo": "opcion_multiple",
         "pregunta": "¿Qué instrumento musical es típico del folclore español?",
@@ -2072,7 +2072,7 @@
         "respuestaCorrecta": 2
       },
       {
-        "id": "t2_068",
+        "id": "t4_008",
         "code_range": "4008",
         "tipo": "opcion_multiple",
         "pregunta": "Isabel Coixet es una...",
@@ -2084,7 +2084,7 @@
         "respuestaCorrecta": 2
       },
       {
-        "id": "t2_069",
+        "id": "t4_009",
         "code_range": "4009",
         "tipo": "opcion_multiple",
         "pregunta": "Una de las cantantes españolas más famosas actualmente es...",
@@ -2096,7 +2096,7 @@
         "respuestaCorrecta": 0
       },
       {
-        "id": "t2_070",
+        "id": "t4_010",
         "code_range": "4010",
         "tipo": "opcion_multiple",
         "pregunta": "¿En qué ciudad de España hay una mezquita que es Patrimonio de la Humanidad?",
@@ -2108,7 +2108,7 @@
         "respuestaCorrecta": 1
       },
       {
-        "id": "t2_071",
+        "id": "t4_011",
         "code_range": "4011",
         "tipo": "opcion_multiple",
         "pregunta": "¿En qué ciudad de España se encuentra la Alhambra, que es Patrimonio de la Humanidad?",
@@ -2120,7 +2120,7 @@
         "respuestaCorrecta": 2
       },
       {
-        "id": "t2_072",
+        "id": "t4_012",
         "code_range": "4012",
         "tipo": "opcion_multiple",
         "pregunta": "¿Dónde está la Sagrada Familia, el monumento de Gaudí?",
@@ -2132,7 +2132,7 @@
           "respuestaCorrecta": 0
       },
       {
-        "id": "t2_073",
+        "id": "t4_013",
         "code_range": "4013",
         "tipo": "opcion_multiple",
         "pregunta": "Pablo Picasso fue un...",
@@ -2144,7 +2144,7 @@
         "respuestaCorrecta": 0
       },
       {
-        "id": "t2_074",
+        "id": "t4_014",
         "code_range": "4014",
         "tipo": "opcion_multiple",
         "pregunta": "¿Cómo se llama la mayor institución pública que investiga en España?",
@@ -2156,7 +2156,7 @@
         "respuestaCorrecta": 1
       },
       {
-        "id": "t2_075",
+        "id": "t4_015",
         "code_range": "4015",
         "tipo": "opcion_multiple",
         "pregunta": "Paco de Lucía fue un...",
@@ -2168,7 +2168,7 @@
         "respuestaCorrecta": 1
       },
       {
-        "id": "t2_076",
+        "id": "t4_016",
         "code_range": "4016",
         "tipo": "opcion_multiple",
         "pregunta": "¿Cuál de estas manifestaciones folclóricas es patrimonio cultural inmaterial de la Humanidad?",
@@ -2180,7 +2180,7 @@
         "respuestaCorrecta": 0
       },
       {
-        "id": "t2_077",
+        "id": "t4_017",
         "code_range": "4017",
         "tipo": "opcion_multiple",
         "pregunta": "¿Cuál es la moneda común en muchos países de la Unión Europea?",
@@ -2192,7 +2192,7 @@
         "respuestaCorrecta": 0
       },
       {
-        "id": "t2_078",
+        "id": "t4_018",
         "code_range": "4018",
         "tipo": "opcion_multiple",
         "pregunta": "La fiesta de la Tomatina se celebra en...",
@@ -2204,7 +2204,7 @@
         "respuestaCorrecta": 1
       },
       {
-        "id": "t2_079",
+        "id": "t4_019",
         "code_range": "4019",
         "tipo": "opcion_multiple",
         "pregunta": "La Feria del Libro se celebra en toda España, normalmente en...",
@@ -2216,7 +2216,7 @@
         "respuestaCorrecta": 1
       },
       {
-        "id": "t2_080",
+        "id": "t4_020",
         "code_range": "4020",
         "tipo": "opcion_multiple",
         "pregunta": "La Liga y la Copa del Rey son competiciones de...",
@@ -2228,7 +2228,7 @@
         "respuestaCorrecta": 2
       },
       {
-        "id": "t2_081",
+        "id": "t4_021",
         "code_range": "4021",
         "tipo": "opcion_multiple",
         "pregunta": "¿Quién ha recibido el Premio Nobel de Literatura?",
@@ -2240,7 +2240,7 @@
         "respuestaCorrecta": 2
       },
       {
-        "id": "t2_082",
+        "id": "t4_022",
         "code_range": "4022",
         "tipo": "opcion_multiple",
         "pregunta": "Las chirigonas de Cádiz son típicas de...",
@@ -2252,7 +2252,7 @@
         "respuestaCorrecta": 1
       },
       {
-        "id": "t2_083",
+        "id": "t4_023",
         "code_range": "4023",
         "tipo": "opcion_multiple",
         "pregunta": "Daniel Molina, Susana Rodriguez y Sara Pérez son...",
@@ -2264,7 +2264,7 @@
         "respuestaCorrecta": 0
       },
       {
-        "id": "t2_084",
+        "id": "t4_024",
         "code_range": "4024",
         "tipo": "opcion_multiple",
         "pregunta": "¿Qué toman los españoles la noche del 31 de diciembre para celebrar el cambio de año?",
@@ -2276,7 +2276,7 @@
           "respuestaCorrecta": 1
       },
       {
-        "id": "t2_085",
+        "id": "t4_025",
         "code_range": "4025",
         "tipo": "opcion_multiple",
         "pregunta": "¿Dónde está el Museo del Prado?",
@@ -2288,7 +2288,7 @@
         "respuestaCorrecta": 0
       },
       {
-        "id": "t2_086",
+        "id": "t4_026",
         "code_range": "4026",
         "tipo": "opcion_multiple",
         "pregunta": "¿Dónde se celebra un famoso festival de cine?",
@@ -2300,7 +2300,7 @@
         "respuestaCorrecta": 0
       },
       {
-        "id": "t2_087",
+        "id": "t4_027",
         "code_range": "4027",
         "tipo": "opcion_multiple",
         "pregunta": "¿Qué escritora española escribe en otra lengua oficial de España?",
@@ -2312,7 +2312,7 @@
         "respuestaCorrecta": 0
       },
       {
-        "id": "t2_088",
+        "id": "t4_028",
         "code_range": "4028",
         "tipo": "opcion_multiple",
         "pregunta": "¿Qué 3 culturas convivieron en la España medieval?",
@@ -2324,7 +2324,7 @@
         "respuestaCorrecta": 0
       },
       {
-        "id": "t2_089",
+        "id": "t4_029",
         "code_range": "4029",
         "tipo": "opcion_multiple",
         "pregunta": "El 6 de diciembre se celebra en España",
@@ -2336,7 +2336,7 @@
         "respuestaCorrecta": 0
       },
       {
-        "id": "t2_090",
+        "id": "t4_030",
         "code_range": "4030",
         "tipo": "opcion_multiple",
         "pregunta": "¿Dónde se encuentran las Cuevas de Altamira que son Patrimonio de la Humanidad?",
@@ -2348,7 +2348,7 @@
         "respuestaCorrecta": 2
       },
       {
-        "id": "t2_091",
+        "id": "t4_031",
         "code_range": "4031",
         "tipo": "opcion_multiple",
         "pregunta": "La Transición española a la democracia comienza en...",
@@ -2360,7 +2360,7 @@
         "respuestaCorrecta": 1
       },
       {
-        "id": "t2_092",
+        "id": "t4_032",
         "code_range": "4032",
         "tipo": "opcion_multiple",
         "pregunta": "El premio Cervantes se otorga a...",
@@ -2372,7 +2372,7 @@
         "respuestaCorrecta": 1
       },
       {
-        "id": "t2_093",
+        "id": "t4_033",
         "code_range": "4033",
         "tipo": "opcion_multiple",
         "pregunta": "Los premios Goya están relacionados con...",
@@ -2384,7 +2384,7 @@
         "respuestaCorrecta": 0
       },
       {
-        "id": "t2_094",
+        "id": "t4_034",
         "code_range": "4034",
         "tipo": "opcion_multiple",
         "pregunta": "¿Qué premios promueven en España valores científicos, culturales y humanísticos?",
@@ -2396,7 +2396,7 @@
         "respuestaCorrecta": 1
       },
       {
-        "id": "t2_095",
+        "id": "t4_035",
         "code_range": "4035",
         "tipo": "opcion_multiple",
         "pregunta": "¿Cuándo fueron los Juegos Olímpicos de Barcelona?",
@@ -2408,7 +2408,7 @@
         "respuestaCorrecta": 0
       },
       {
-        "id": "t2_096",
+        "id": "t4_036",
         "code_range": "4036",
         "tipo": "opcion_multiple",
         "pregunta": "El escritor Miguel de Cervantes nació en...",
@@ -2425,7 +2425,7 @@
     "nombre": "Organización territorial del Estado",
     "preguntas": [
       {
-        "id": "t3_001",
+        "id": "t5_001",
         "code_range": "5001",
         "tipo": "opcion_multiple",
         "pregunta": "¿Quién hace el DNI?",
@@ -2437,7 +2437,7 @@
         "respuestaCorrecta": 0
       },
       {
-        "id": "t3_002",
+        "id": "t5_002",
         "code_range": "5002",
         "tipo": "opcion_multiple",
         "pregunta": "¿Cuál es el documento que certifica el lugar de residencia del titular?",
@@ -2449,7 +2449,7 @@
         "respuestaCorrecta": 0
       },
       {
-        "id": "t3_003",
+        "id": "t5_003",
         "code_range": "5003",
         "tipo": "opcion_multiple",
         "pregunta": "Para hacer el DNI debes acudir a...",
@@ -2461,7 +2461,7 @@
         "respuestaCorrecta": 0
       },
       {
-        "id": "t3_004",
+        "id": "t5_004",
         "code_range": "5004",
         "tipo": "opcion_multiple",
         "pregunta": "¿Cuál es la edad mínima para conducir?",
@@ -2473,7 +2473,7 @@
         "respuestaCorrecta": 1
       },
       {
-        "id": "t3_005",
+        "id": "t5_005",
         "code_range": "5005",
         "tipo": "opcion_multiple",
         "pregunta": "El carné de conducir se hace en...",
@@ -2485,7 +2485,7 @@
         "respuestaCorrecta": 0
       },
       {
-        "id": "t3_006",
+        "id": "t5_006",
         "code_range": "5006",
         "tipo": "opcion_multiple",
         "pregunta": "Para sacar el carné de conducir hay que aprobar...",
@@ -2497,7 +2497,7 @@
         "respuestaCorrecta": 2
       },
       {
-        "id": "t3_007",
+        "id": "t5_007",
         "code_range": "5007",
         "tipo": "opcion_multiple",
         "pregunta": "¿Dónde se tramita el libro de familia?",
@@ -2509,7 +2509,7 @@
         "respuestaCorrecta": 0
       },
       {
-        "id": "t3_008",
+        "id": "t5_008",
         "code_range": "5008",
         "tipo": "opcion_multiple",
         "pregunta": "¿Cuál de estos canales de tv es autonómico?",
@@ -2521,7 +2521,7 @@
         "respuestaCorrecta": 2
       },
       {
-        "id": "t3_009",
+        "id": "t5_009",
         "code_range": "5009",
         "tipo": "opcion_multiple",
         "pregunta": "¿Cuánto dura el permiso de maternidad o paternidad?",
@@ -2533,7 +2533,7 @@
         "respuestaCorrecta": 1
       },
       {
-        "id": "t3_010",
+        "id": "t5_010",
         "code_range": "5010",
         "tipo": "opcion_multiple",
         "pregunta": "¿Cuál es la tasa máxima de alcohol en sangre permitida para conductores, en gramos por litro?",
@@ -2545,7 +2545,7 @@
         "respuestaCorrecta": 0
       },
       {
-        "id": "t3_011",
+        "id": "t5_011",
         "code_range": "5011",
         "tipo": "opcion_multiple",
         "pregunta": "Las viviendas de protección oficial...",
@@ -2557,7 +2557,7 @@
         "respuestaCorrecta": 0
       },
       {
-        "id": "t3_012",
+        "id": "t5_012",
         "code_range": "5012",
         "tipo": "opcion_multiple",
         "pregunta": "¿Qué comunidad autónoma es conocida por la calidad de su aceite de Oliva?",
@@ -2569,7 +2569,7 @@
           "respuestaCorrecta": 1
       },
       {
-        "id": "t3_013",
+        "id": "t5_013",
         "code_range": "5013",
         "tipo": "opcion_multiple",
         "pregunta": "¿Cómo se llama la revisión que deben pasar obligatoriamente los coches?",
@@ -2581,7 +2581,7 @@
         "respuestaCorrecta": 1
       },
       {
-        "id": "t3_014",
+        "id": "t5_014",
         "code_range": "5014",
         "tipo": "opcion_multiple",
         "pregunta": "El aperitivo que acompaña a la bebida en bares y restaurantes se llama...",
@@ -2593,7 +2593,7 @@
         "respuestaCorrecta": 0
       },
       {
-        "id": "t3_015",
+        "id": "t5_015",
         "code_range": "5015",
         "tipo": "opcion_multiple",
         "pregunta": "¿Dónde se tramita la tarjeta sanitaria?",
@@ -2605,7 +2605,7 @@
         "respuestaCorrecta": 1
       },
       {
-        "id": "t3_016",
+        "id": "t5_016",
         "code_range": "5016",
         "tipo": "opcion_multiple",
         "pregunta": "¿Con cuántos hijos una familia es numerosa?",
@@ -2617,7 +2617,7 @@
         "respuestaCorrecta": 2
       },
       {
-        "id": "t3_017",
+        "id": "t5_017",
         "code_range": "5017",
         "tipo": "opcion_multiple",
         "pregunta": "En España está permitido el matrimonio...",
@@ -2629,7 +2629,7 @@
         "respuestaCorrecta": 1
       },
       {
-        "id": "t3_018",
+        "id": "t5_018",
         "code_range": "5018",
         "tipo": "opcion_multiple",
         "pregunta": "Los propietarios de perros deben registrarlos en...",
@@ -2641,7 +2641,7 @@
         "respuestaCorrecta": 2
       },
       {
-        "id": "t3_019",
+        "id": "t5_019",
         "code_range": "5019",
         "tipo": "opcion_multiple",
         "pregunta": "Los principales ingredientes de la tortilla española son huevos y...",
@@ -2653,7 +2653,7 @@
         "respuestaCorrecta": 1
       },
       {
-        "id": "t3_020",
+        "id": "t5_020",
         "code_range": "5020",
         "tipo": "opcion_multiple",
         "pregunta": "¿Quién es un cocinero famoso dentro y fuera de España?",
@@ -2665,7 +2665,7 @@
         "respuestaCorrecta": 0
       },
       {
-        "id": "t3_021",
+        "id": "t5_021",
         "code_range": "5021",
         "tipo": "opcion_multiple",
         "pregunta": "¿Cuál de estos canales de tv es público?",
@@ -2677,7 +2677,7 @@
         "respuestaCorrecta": 1
       },
       {
-        "id": "t3_022",
+        "id": "t5_022",
         "code_range": "5022",
         "tipo": "opcion_multiple",
         "pregunta": "En una comunidad de vecinos, una de las normas es...",
@@ -2689,7 +2689,7 @@
         "respuestaCorrecta": 1
       },
       {
-        "id": "t3_023",
+        "id": "t5_023",
         "code_range": "5023",
         "tipo": "opcion_multiple",
         "pregunta": "La sangría es una bebida compuesta por refresco, vino y...",
@@ -2701,7 +2701,7 @@
         "respuestaCorrecta": 0
       },
       {
-        "id": "t3_024",
+        "id": "t5_024",
         "code_range": "5024",
         "tipo": "opcion_multiple",
         "pregunta": "La sidra es una bebida típica de...",
@@ -2713,7 +2713,7 @@
           "respuestaCorrecta": 0
       },
       {
-        "id": "t3_025",
+        "id": "t5_025",
         "code_range": "5025",
         "tipo": "opcion_multiple",
         "pregunta": "Los españoles tienen dos apellidos, el primero es...",
@@ -2725,7 +2725,7 @@
         "respuestaCorrecta": 2
       },
       {
-        "id": "t3_026",
+        "id": "t5_026",
         "code_range": "5026",
         "tipo": "opcion_multiple",
         "pregunta": "¿Cuándo es la fiesta Nacional de España?",
@@ -2737,7 +2737,7 @@
         "respuestaCorrecta": 0
       },
       {
-        "id": "t3_027",
+        "id": "t5_027",
         "code_range": "5027",
         "tipo": "opcion_multiple",
         "pregunta": "¿Cuál es el horario habitual de los hipermercados y centros comerciales?",
@@ -2749,7 +2749,7 @@
         "respuestaCorrecta": 1
       },
       {
-        "id": "t3_028",
+        "id": "t5_028",
         "code_range": "5028",
         "tipo": "opcion_multiple",
         "pregunta": "¿Dónde se hace el pasaporte?",
@@ -2761,7 +2761,7 @@
         "respuestaCorrecta": 1
       },
       {
-        "id": "t3_029",
+        "id": "t5_029",
         "code_range": "5029",
         "tipo": "opcion_multiple",
         "pregunta": "El Ministerio de Igualdad es el encargado de luchar contra la violencia de género y la...",
@@ -2773,7 +2773,7 @@
         "respuestaCorrecta": 1
       },
       {
-        "id": "t3_030",
+        "id": "t5_030",
         "code_range": "5030",
         "tipo": "opcion_multiple",
         "pregunta": "¿Cuál de estas regiones es conocida por sus vinos con denominación de origen?",
@@ -2785,7 +2785,7 @@
         "respuestaCorrecta": 0
       },
       {
-        "id": "t3_031",
+        "id": "t5_031",
         "code_range": "5031",
         "tipo": "opcion_multiple",
         "pregunta": "El DNI se hace...",
@@ -2797,7 +2797,7 @@
         "respuestaCorrecta": 1
       },
       {
-        "id": "t3_032",
+        "id": "t5_032",
         "code_range": "5032",
         "tipo": "opcion_multiple",
         "pregunta": "El horario de Canarias, con respecto a la península, es de...",
@@ -2809,7 +2809,7 @@
         "respuestaCorrecta": 1
       },
       {
-        "id": "t3_033",
+        "id": "t5_033",
         "code_range": "5033",
         "tipo": "opcion_multiple",
         "pregunta": "Para acceder a la universidad se debe superar una prueba de evaluación llamada...",
@@ -2821,7 +2821,7 @@
         "respuestaCorrecta": 2
       },
       {
-        "id": "t3_034",
+        "id": "t5_034",
         "code_range": "5034",
         "tipo": "opcion_multiple",
         "pregunta": "¿Cuál de estos productos necesita importar España de otros países?",
@@ -2833,7 +2833,7 @@
         "respuestaCorrecta": 0
       },
       {
-        "id": "t3_035",
+        "id": "t5_035",
         "code_range": "5035",
         "tipo": "opcion_multiple",
         "pregunta": "¿Qué tipo de impuesto tienen que pagar los ciudadanos en España?",
@@ -2845,7 +2845,7 @@
         "respuestaCorrecta": 2
       },
       {
-        "id": "t3_036",
+        "id": "t5_036",
         "code_range": "5036",
         "tipo": "opcion_multiple",
         "pregunta": "Los adultos sin Bachillerato pueden estudiar en la Universidad haciendo una prueba especial a partir de los...",
@@ -2857,7 +2857,7 @@
           "respuestaCorrecta": 2
       },
       {
-        "id": "t3_037",
+        "id": "t5_037",
         "code_range": "5037",
         "tipo": "opcion_multiple",
         "pregunta": "¿Dónde puede encontrarse la siguiente norma: <<Dejar salir antes de entrar>>?",
@@ -2869,7 +2869,7 @@
         "respuestaCorrecta": 0
       },
       {
-        "id": "t3_038",
+        "id": "t5_038",
         "code_range": "5038",
         "tipo": "opcion_multiple",
         "pregunta": "El Bachillerato en España...",
@@ -2881,7 +2881,7 @@
         "respuestaCorrecta": 1
       },
       {
-        "id": "t3_039",
+        "id": "t5_039",
         "code_range": "5039",
         "tipo": "opcion_multiple",
         "pregunta": "El impuesto sobre el Valor Añadido (IVA) forma parte de los...",
@@ -2893,7 +2893,7 @@
         "respuestaCorrecta": 0
       },
       {
-        "id": "t3_040",
+        "id": "t5_040",
         "code_range": "5040",
         "tipo": "opcion_multiple",
         "pregunta": "¿Qué número reciben los trabajadores al comenzar su primero empleo?",
@@ -2905,7 +2905,7 @@
         "respuestaCorrecta": 0
       },
       {
-        "id": "t3_041",
+        "id": "t5_041",
         "code_range": "5041",
         "tipo": "opcion_multiple",
         "pregunta": "Los colegios públicos...",
@@ -2917,7 +2917,7 @@
         "respuestaCorrecta": 2
       },
       {
-        "id": "t3_042",
+        "id": "t5_042",
         "code_range": "5042",
         "tipo": "opcion_multiple",
         "pregunta": "¿Cuál de estos puertos es uno de los principales de España?",
@@ -2929,7 +2929,7 @@
         "respuestaCorrecta": 2
       },
       {
-        "id": "t3_043",
+        "id": "t5_043",
         "code_range": "5043",
         "tipo": "opcion_multiple",
         "pregunta": "Un colegio concertado es un colegio privado que...",
@@ -2941,7 +2941,7 @@
         "respuestaCorrecta": 0
       },
       {
-        "id": "t3_044",
+        "id": "t5_044",
         "code_range": "5044",
         "tipo": "opcion_multiple",
         "pregunta": "España exporta productos principalmente a países...",
@@ -2953,7 +2953,7 @@
         "respuestaCorrecta": 1
       },
       {
-        "id": "t3_045",
+        "id": "t5_045",
         "code_range": "5045",
         "tipo": "opcion_multiple",
         "pregunta": "Las bibliotecas públicas son gratuitas para...",
@@ -2965,7 +2965,7 @@
         "respuestaCorrecta": 0
       },
       {
-        "id": "t3_046",
+        "id": "t5_046",
         "code_range": "5046",
         "tipo": "opcion_multiple",
         "pregunta": "¿Cuál de estos productos exporta España más que importa?",
@@ -2977,7 +2977,7 @@
         "respuestaCorrecta": 2
       },
       {
-        "id": "t3_047",
+        "id": "t5_047",
         "code_range": "5047",
         "tipo": "opcion_multiple",
         "pregunta": "Una persona mayor de 18 años puede obtener el título de Graduado en Educación Secundaria Obligatoria en...",
@@ -2989,7 +2989,7 @@
         "respuestaCorrecta": 0
       },
       {
-        "id": "t3_048",
+        "id": "t5_048",
         "code_range": "5048",
         "tipo": "opcion_multiple",
         "pregunta": "La formación profesional...",
@@ -3001,7 +3001,7 @@
           "respuestaCorrecta": 1
       },
       {
-        "id": "t3_049",
+        "id": "t5_049",
         "code_range": "5049",
         "tipo": "opcion_multiple",
         "pregunta": "¿Adónde vamos para ver al médico de familia o al pediatra?",
@@ -3013,7 +3013,7 @@
         "respuestaCorrecta": 1
       },
       {
-        "id": "t3_050",
+        "id": "t5_050",
         "code_range": "5050",
         "tipo": "opcion_multiple",
         "pregunta": "¿Para cuántos años vale la tarjeta sanitaria europea?",
@@ -3025,7 +3025,7 @@
         "respuestaCorrecta": 1
       },
       {
-        "id": "t3_051",
+        "id": "t5_051",
         "code_range": "5051",
         "tipo": "opcion_multiple",
         "pregunta": "¿A qué hora se cena normalmente en España?",
@@ -3037,7 +3037,7 @@
         "respuestaCorrecta": 2
       },
       {
-        "id": "t3_052",
+        "id": "t5_052",
         "code_range": "5052",
         "tipo": "opcion_multiple",
         "pregunta": "¿Cuál es el número de teléfono único para cualquier emergencia?",
@@ -3049,7 +3049,7 @@
         "respuestaCorrecta": 1
       },
       {
-        "id": "t3_053",
+        "id": "t5_053",
         "code_range": "5053",
         "tipo": "opcion_multiple",
         "pregunta": "¿Cuál es un periódico deportivo?",
@@ -3061,7 +3061,7 @@
         "respuestaCorrecta": 1
       },
       {
-        "id": "t3_054",
+        "id": "t5_054",
         "code_range": "5054",
         "tipo": "opcion_multiple",
         "pregunta": "¿Dónde se venden sellos y tabacos?",
@@ -3073,7 +3073,7 @@
         "respuestaCorrecta": 2
       },
       {
-        "id": "t3_055",
+        "id": "t5_055",
         "code_range": "5055",
         "tipo": "opcion_multiple",
         "pregunta": "¿Cómo se llama el tren español de alta velocidad?",
@@ -3085,7 +3085,7 @@
         "respuestaCorrecta": 0
       },
       {
-        "id": "t3_056",
+        "id": "t5_056",
         "code_range": "5056",
         "tipo": "opcion_multiple",
         "pregunta": "La organización que trabaja para conseguir la integración de las personas con discapacidad visual es...",
@@ -3097,7 +3097,7 @@
         "respuestaCorrecta": 0
       },
       {
-        "id": "t3_057",
+        "id": "t5_057",
         "code_range": "5057",
         "tipo": "opcion_multiple",
         "pregunta": "El camino de Santiago es...",
@@ -3109,7 +3109,7 @@
         "respuestaCorrecta": 0
       },
       {
-        "id": "t3_058",
+        "id": "t5_058",
         "code_range": "5058",
         "tipo": "opcion_multiple",
         "pregunta": "¿Cuál es el canal de tv estatal que transmite noticias de actualidad nacional e internacional continuamente?",
@@ -3121,7 +3121,7 @@
         "respuestaCorrecta": 2
       },
       {
-        "id": "t3_059",
+        "id": "t5_059",
         "code_range": "5059",
         "tipo": "opcion_multiple",
         "pregunta": "El teléfono gratuito para las victimas de violencia de género es...",
@@ -3133,7 +3133,7 @@
         "respuestaCorrecta": 0
       },
       {
-        "id": "t3_060",
+        "id": "t5_060",
         "code_range": "5060",
         "tipo": "opcion_multiple",
         "pregunta": "En España, la red de trenes puede ser de larga distancia, de media distancia y...",
@@ -3145,7 +3145,7 @@
           "respuestaCorrecta": 0
       },
       {
-        "id": "t3_061",
+        "id": "t5_061",
         "code_range": "5061",
         "tipo": "opcion_multiple",
         "pregunta": "¿Qué está prohibido hacer en la puerta de un hospital o colegio?",
@@ -3157,7 +3157,7 @@
         "respuestaCorrecta": 0
       },
       {
-        "id": "t3_062",
+        "id": "t5_062",
         "code_range": "5062",
         "tipo": "opcion_multiple",
         "pregunta": "Cuando compramos 250 gramos de un alimento estamos comprando...",
@@ -3169,7 +3169,7 @@
         "respuestaCorrecta": 1
       },
       {
-        "id": "t3_063",
+        "id": "t5_063",
         "code_range": "5063",
         "tipo": "opcion_multiple",
         "pregunta": "Si compramos una botella de agua de 750 ml, compramos una botella de...",
@@ -3181,7 +3181,7 @@
         "respuestaCorrecta": 0
       },
       {
-        "id": "t3_064",
+        "id": "t5_064",
         "code_range": "5064",
         "tipo": "opcion_multiple",
         "pregunta": "¿Dónde se compran las medicinas con receta?",
@@ -3193,7 +3193,7 @@
         "respuestaCorrecta": 2
       },
       {
-        "id": "t3_065",
+        "id": "t5_065",
         "code_range": "5065",
         "tipo": "opcion_multiple",
         "pregunta": "¿Cuál de estas recomendaciones podemos encontrar en un parque?",
@@ -3205,7 +3205,7 @@
         "respuestaCorrecta": 0
       },
       {
-        "id": "t3_066",
+        "id": "t5_066",
         "code_range": "5066",
         "tipo": "opcion_multiple",
         "pregunta": "¿Cuál de las siguientes cosas es obligatoria para el propietario de un coche?",
@@ -3217,7 +3217,7 @@
         "respuestaCorrecta": 1
       },
       {
-        "id": "t3_067",
+        "id": "t5_067",
         "code_range": "5067",
         "tipo": "opcion_multiple",
         "pregunta": "El aeropuerto Adolfo Suárez está en...",
@@ -3229,7 +3229,7 @@
         "respuestaCorrecta": 0
       },
       {
-        "id": "t3_068",
+        "id": "t5_068",
         "code_range": "5068",
         "tipo": "opcion_multiple",
         "pregunta": "En un coche es obligatorio el uso del cinturón de seguridad...",
@@ -3241,7 +3241,7 @@
         "respuestaCorrecta": 2
       },
       {
-        "id": "t3_069",
+        "id": "t5_069",
         "code_range": "5069",
         "tipo": "opcion_multiple",
         "pregunta": "¿Cuál es el límite de velocidad en autopistas?",
@@ -3253,7 +3253,7 @@
         "respuestaCorrecta": 1
       },
       {
-        "id": "t3_070",
+        "id": "t5_070",
         "code_range": "5070",
         "tipo": "opcion_multiple",
         "pregunta": "Ceder el asiento a las personas con movilidad reducida es una norma que encontramos indicada en...",
@@ -3265,7 +3265,7 @@
         "respuestaCorrecta": 0
       },
       {
-        "id": "t3_071",
+        "id": "t5_071",
         "code_range": "5071",
         "tipo": "opcion_multiple",
         "pregunta": "¿En qué caso se retira el permiso de conducir?",
@@ -3277,7 +3277,7 @@
         "respuestaCorrecta": 1
       },
       {
-        "id": "t3_072",
+        "id": "t5_072",
         "code_range": "5072",
         "tipo": "opcion_multiple",
         "pregunta": "¿Qué significa RENFE?",
@@ -3289,7 +3289,7 @@
           "respuestaCorrecta": 1
       },
       {
-        "id": "t3_073",
+        "id": "t5_073",
         "code_range": "5073",
         "tipo": "opcion_multiple",
         "pregunta": "¿Los españoles necesitan el pasaporte para viajar a...?",
@@ -3301,7 +3301,7 @@
         "respuestaCorrecta": 1
       },
       {
-        "id": "t3_074",
+        "id": "t5_074",
         "code_range": "5074",
         "tipo": "opcion_multiple",
         "pregunta": "¿Cuál es la edad mínima para trabajar en España?",
@@ -3313,7 +3313,7 @@
         "respuestaCorrecta": 0
       },
       {
-        "id": "t3_075",
+        "id": "t5_075",
         "code_range": "5075",
         "tipo": "opcion_multiple",
         "pregunta": "¿Cuál es el sector de mayor peso en la economía española?",
@@ -3325,7 +3325,7 @@
         "respuestaCorrecta": 1
       },
       {
-        "id": "t3_076",
+        "id": "t5_076",
         "code_range": "5076",
         "tipo": "opcion_multiple",
         "pregunta": "España es innovadora en el sector de...",
@@ -3337,7 +3337,7 @@
         "respuestaCorrecta": 1
       },
       {
-        "id": "t3_077",
+        "id": "t5_077",
         "code_range": "5077",
         "tipo": "opcion_multiple",
         "pregunta": "¿Cómo se llama la ley laboral más importante de España?",
@@ -3349,7 +3349,7 @@
         "respuestaCorrecta": 1
       },
       {
-        "id": "t3_078",
+        "id": "t5_078",
         "code_range": "5078",
         "tipo": "opcion_multiple",
         "pregunta": "¿Cuál de estos establecimientos está abierto 24 horas si es necesario?",
@@ -3361,7 +3361,7 @@
         "respuestaCorrecta": 0
       },
       {
-        "id": "t3_079",
+        "id": "t5_079",
         "code_range": "5079",
         "tipo": "opcion_multiple",
         "pregunta": "La educación infantil en España...",
@@ -3373,7 +3373,7 @@
         "respuestaCorrecta": 1
       },
       {
-        "id": "t3_080",
+        "id": "t5_080",
         "code_range": "5080",
         "tipo": "opcion_multiple",
         "pregunta": "¿Cuándo empieza el calendario escolar?",
@@ -3385,7 +3385,7 @@
         "respuestaCorrecta": 1
       },
       {
-        "id": "t3_081",
+        "id": "t5_081",
         "code_range": "5081",
         "tipo": "opcion_multiple",
         "pregunta": "Las escuelas Oficiales de Idiomas...",
@@ -3397,7 +3397,7 @@
         "respuestaCorrecta": 1
       },
       {
-        "id": "t3_082",
+        "id": "t5_082",
         "code_range": "5082",
         "tipo": "opcion_multiple",
         "pregunta": "¿Cómo se llama el documento oficial que recoge las fechas de todos los contratos de trabajo de una persona?",
@@ -3409,7 +3409,7 @@
         "respuestaCorrecta": 0
       },
       {
-        "id": "t3_083",
+        "id": "t5_083",
         "code_range": "5083",
         "tipo": "opcion_multiple",
         "pregunta": "Los convenios colectivos de una empresa son los que se firman con los representantes de los trabajadores sobre...",
@@ -3421,7 +3421,7 @@
         "respuestaCorrecta": 0
       },
       {
-        "id": "t3_084",
+        "id": "t5_084",
         "code_range": "5084",
         "tipo": "opcion_multiple",
         "pregunta": "¿Cuál de estas comunidades autónomas tiene el PIB por habitante más alto?",
