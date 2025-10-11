@@ -116,7 +116,7 @@ ccse-trainer/
 │   └── index.ts                # Configuración CCSE, rutas, mensajes
 │
 ├── data/                        # Datos de la aplicación
-│   └── questions.json          # Base de datos de preguntas (3400+)
+│   └── questions.json          # Base de datos de preguntas (300+)
 │
 ├── lib/                         # Librerías y utilidades
 │   ├── formatters.ts           # Funciones de formateo
@@ -153,8 +153,10 @@ ccse-trainer/
 
 ### Distribución de Preguntas
 - **Tarea 1**: Gobierno, legislación y participación ciudadana - **10 preguntas**
-- **Tarea 2**: Derechos y deberes fundamentales - **8 preguntas**
-- **Tarea 3**: Organización territorial del Estado - **7 preguntas**
+- **Tarea 2**: Derechos y deberes fundamentales - **3 preguntas**
+- **Tarea 3**: Organización territorial de España. Geografía física y política - **2 preguntas**
+- **Tarea 4**: Cultura e historia de España - **3 preguntas**
+- **Tarea 5**: Sociedad española - **7 preguntas**
 
 ### Requisitos para Aprobar
 - **Total de preguntas**: 25
@@ -162,7 +164,7 @@ ccse-trainer/
 - **Aciertos mínimos**: 15 (60%)
 
 ### Tipos de Preguntas
-- Opción múltiple (A, B, C, D)
+- Opción múltiple (A, B, C)
 - Verdadero/Falso
 
 ## 🛠️ Stack Tecnológico
