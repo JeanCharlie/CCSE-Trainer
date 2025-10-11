@@ -1698,7 +1698,12 @@
         "tipo": "verdadero_falso",
         "pregunta": "En España los ciudadanos pueden elegir en qué ciudad quieren vivir.",
         "respuestaCorrecta": true
-      },
+      }
+    ]
+  },
+  "tarea3": {
+    "nombre": "Organización territorial de España. Geografía física y política",
+    "preguntas": [
       {
         "id": "t3_001",
         "code_range": "3001",
@@ -1986,7 +1991,12 @@
           "Asturias"
         ],
         "respuestaCorrecta": 2
-      },
+      }
+    ]
+  },
+  "tarea4": {
+    "nombre": "Cultura e historia de España",
+    "preguntas": [
       {
         "id": "t4_001",
         "code_range": "4001",
@@ -2421,8 +2431,8 @@
       }
     ]
   },
-  "tarea3": {
-    "nombre": "Organización territorial del Estado",
+  "tarea5": {
+    "nombre": "Sociedad española",
     "preguntas": [
       {
         "id": "t5_001",

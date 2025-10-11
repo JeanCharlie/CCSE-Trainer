@@ -52,23 +52,25 @@ export function obtenerRespuestaCorrectaTexto(pregunta: PreguntaSeleccionada): s
 
 /**
  * Obtiene el nombre de la tarea basado en el ID de la pregunta
- * El id tiene formato t1_xxx, t2_xxx o t3_xxx
+ * El id tiene formato t1_xxx, t2_xxx, t3_xxx, t4_xxx o t5_xxx
  */
 export function obtenerNombreTarea(pregunta: PreguntaSeleccionada): string {
-  // Usar el id directamente, es más confiable (t1_xxx, t2_xxx, t3_xxx)
+  // Usar el id directamente, es más confiable (t1_xxx, t2_xxx, t3_xxx, t4_xxx, t5_xxx)
   if (pregunta.id.startsWith('t1_')) return 'Tarea 1';
   if (pregunta.id.startsWith('t2_')) return 'Tarea 2';
   if (pregunta.id.startsWith('t3_')) return 'Tarea 3';
+  if (pregunta.id.startsWith('t4_')) return 'Tarea 4';
+  if (pregunta.id.startsWith('t5_')) return 'Tarea 5';
   
   return 'Tarea';
 }
 
 /**
  * Obtiene el nombre completo de la tarea con su descripción
- * El id tiene formato t1_xxx, t2_xxx o t3_xxx
+ * El id tiene formato t1_xxx, t2_xxx, t3_xxx, t4_xxx o t5_xxx
  */
 export function obtenerNombreTareaCompleto(pregunta: PreguntaSeleccionada): string {
-  // Usar el id directamente, es más confiable (t1_xxx, t2_xxx, t3_xxx)
+  // Usar el id directamente, es más confiable (t1_xxx, t2_xxx, t3_xxx, t4_xxx, t5_xxx)
   if (pregunta.id.startsWith('t1_')) {
     return 'Tarea 1: Gobierno, legislación y participación ciudadana';
   }
@@ -76,7 +78,13 @@ export function obtenerNombreTareaCompleto(pregunta: PreguntaSeleccionada): stri
     return 'Tarea 2: Derechos y deberes fundamentales';
   }
   if (pregunta.id.startsWith('t3_')) {
-    return 'Tarea 3: Organización territorial del Estado';
+    return 'Tarea 3: Organización territorial de España. Geografía física y política';
+  }
+  if (pregunta.id.startsWith('t4_')) {
+    return 'Tarea 4: Cultura e historia de España';
+  }
+  if (pregunta.id.startsWith('t5_')) {
+    return 'Tarea 5: Sociedad española';
   }
   
   return 'Tarea desconocida';

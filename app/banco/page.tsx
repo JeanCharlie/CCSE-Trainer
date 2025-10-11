@@ -14,7 +14,7 @@ import {
 } from '@heroicons/react/24/outline';
 import { Footer, Card, Badge } from '../../components';
 
-type FiltroTarea = 'todas' | 'tarea1' | 'tarea2' | 'tarea3';
+type FiltroTarea = 'todas' | 'tarea1' | 'tarea2' | 'tarea3' | 'tarea4' | 'tarea5';
 type FiltroTipo = 'todos' | 'opcion_multiple' | 'verdadero_falso';
 
 export default function BancoPage() {
@@ -33,6 +33,8 @@ export default function BancoPage() {
       if (filtroTarea === 'tarea1' && !pregunta.id.startsWith('t1_')) return false;
       if (filtroTarea === 'tarea2' && !pregunta.id.startsWith('t2_')) return false;
       if (filtroTarea === 'tarea3' && !pregunta.id.startsWith('t3_')) return false;
+      if (filtroTarea === 'tarea4' && !pregunta.id.startsWith('t4_')) return false;
+      if (filtroTarea === 'tarea5' && !pregunta.id.startsWith('t5_')) return false;
     }
     
     // Filtro por tipo
@@ -45,6 +47,8 @@ export default function BancoPage() {
   const totalT1 = todasLasPreguntas.filter(p => p.id.startsWith('t1_')).length;
   const totalT2 = todasLasPreguntas.filter(p => p.id.startsWith('t2_')).length;
   const totalT3 = todasLasPreguntas.filter(p => p.id.startsWith('t3_')).length;
+  const totalT4 = todasLasPreguntas.filter(p => p.id.startsWith('t4_')).length;
+  const totalT5 = todasLasPreguntas.filter(p => p.id.startsWith('t5_')).length;
 
   const toggleRespuesta = (id: string) => {
     const nuevasVisibles = new Set(respuestasVisibles);
@@ -70,6 +74,8 @@ export default function BancoPage() {
     if (pregunta.id.startsWith('t1_')) return 'Tarea 1';
     if (pregunta.id.startsWith('t2_')) return 'Tarea 2';
     if (pregunta.id.startsWith('t3_')) return 'Tarea 3';
+    if (pregunta.id.startsWith('t4_')) return 'Tarea 4';
+    if (pregunta.id.startsWith('t5_')) return 'Tarea 5';
     return 'Tarea';
   };
 
@@ -111,21 +117,31 @@ export default function BancoPage() {
               {todasLasPreguntas.length}
             </div>
           </div>
-          <div className="grid grid-cols-3 gap-2 sm:gap-4">
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-2 sm:gap-4">
             <div className="text-center p-2 sm:p-3 bg-blue-50 rounded-lg">
               <div className="text-xl sm:text-2xl font-bold text-blue-600">{totalT1}</div>
               <div className="text-xs sm:text-sm text-gray-600">Tarea 1</div>
-              <div className="text-[10px] sm:text-xs text-gray-500 hidden sm:block">Gobierno y legislación</div>
+              <div className="text-[10px] sm:text-xs text-gray-500 hidden sm:block">Gobierno</div>
             </div>
             <div className="text-center p-2 sm:p-3 bg-green-50 rounded-lg">
               <div className="text-xl sm:text-2xl font-bold text-green-600">{totalT2}</div>
               <div className="text-xs sm:text-sm text-gray-600">Tarea 2</div>
-              <div className="text-[10px] sm:text-xs text-gray-500 hidden sm:block">Derechos y deberes</div>
+              <div className="text-[10px] sm:text-xs text-gray-500 hidden sm:block">Derechos</div>
             </div>
             <div className="text-center p-2 sm:p-3 bg-purple-50 rounded-lg">
               <div className="text-xl sm:text-2xl font-bold text-purple-600">{totalT3}</div>
               <div className="text-xs sm:text-sm text-gray-600">Tarea 3</div>
-              <div className="text-[10px] sm:text-xs text-gray-500 hidden sm:block">Organización territorial</div>
+              <div className="text-[10px] sm:text-xs text-gray-500 hidden sm:block">Geografía</div>
+            </div>
+            <div className="text-center p-2 sm:p-3 bg-orange-50 rounded-lg">
+              <div className="text-xl sm:text-2xl font-bold text-orange-600">{totalT4}</div>
+              <div className="text-xs sm:text-sm text-gray-600">Tarea 4</div>
+              <div className="text-[10px] sm:text-xs text-gray-500 hidden sm:block">Cultura</div>
+            </div>
+            <div className="text-center p-2 sm:p-3 bg-pink-50 rounded-lg">
+              <div className="text-xl sm:text-2xl font-bold text-pink-600">{totalT5}</div>
+              <div className="text-xs sm:text-sm text-gray-600">Tarea 5</div>
+              <div className="text-[10px] sm:text-xs text-gray-500 hidden sm:block">Sociedad</div>
             </div>
           </div>
         </Card>
@@ -184,6 +200,28 @@ export default function BancoPage() {
               >
                 <span className="hidden sm:inline">Tarea 3 ({totalT3})</span>
                 <span className="sm:hidden">T3</span>
+              </button>
+              <button
+                onClick={() => setFiltroTarea('tarea4')}
+                className={`px-3 sm:px-4 py-2 rounded-lg font-medium text-sm sm:text-base transition-all ${
+                  filtroTarea === 'tarea4'
+                    ? 'bg-orange-600 text-white shadow-md'
+                    : 'bg-orange-50 text-orange-700 hover:bg-orange-100'
+                }`}
+              >
+                <span className="hidden sm:inline">Tarea 4 ({totalT4})</span>
+                <span className="sm:hidden">T4</span>
+              </button>
+              <button
+                onClick={() => setFiltroTarea('tarea5')}
+                className={`px-3 sm:px-4 py-2 rounded-lg font-medium text-sm sm:text-base transition-all ${
+                  filtroTarea === 'tarea5'
+                    ? 'bg-pink-600 text-white shadow-md'
+                    : 'bg-pink-50 text-pink-700 hover:bg-pink-100'
+                }`}
+              >
+                <span className="hidden sm:inline">Tarea 5 ({totalT5})</span>
+                <span className="sm:hidden">T5</span>
               </button>
             </div>
           </div>

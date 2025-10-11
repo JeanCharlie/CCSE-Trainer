@@ -15,15 +15,19 @@ export const CCSE_CONFIG = {
 // Distribución de preguntas por tarea
 export const DISTRIBUCION_PREGUNTAS = {
   TAREA_1: 10,
-  TAREA_2: 8,
-  TAREA_3: 7,
+  TAREA_2: 3,
+  TAREA_3: 2,
+  TAREA_4: 3,
+  TAREA_5: 7,
 } as const;
 
 // Nombres de las tareas
 export const NOMBRES_TAREAS = {
   TAREA_1: 'Tarea 1: Gobierno, legislación y participación ciudadana',
   TAREA_2: 'Tarea 2: Derechos y deberes fundamentales',
-  TAREA_3: 'Tarea 3: Organización territorial del Estado',
+  TAREA_3: 'Tarea 3: Organización territorial de España. Geografía física y política',
+  TAREA_4: 'Tarea 4: Cultura e historia de España',
+  TAREA_5: 'Tarea 5: Sociedad española',
 } as const;
 
 // Tipos de preguntas

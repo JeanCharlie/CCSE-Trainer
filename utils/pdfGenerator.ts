@@ -14,13 +14,15 @@ import { CCSE_CONFIG, APP_METADATA } from '../constants';
 
 /**
  * Obtiene el nombre de la tarea para el PDF (formato corto)
- * Usa el id de la pregunta: t1_xxx = TAREA 1, t2_xxx = TAREA 2, t3_xxx = TAREA 3
+ * Usa el id de la pregunta: t1_xxx = TAREA 1, t2_xxx = TAREA 2, t3_xxx = TAREA 3, t4_xxx = TAREA 4, t5_xxx = TAREA 5
  */
 function obtenerNombreTareaPDF(pregunta: PreguntaSeleccionada): string {
-  // El id siempre tiene el formato t1_xxx, t2_xxx o t3_xxx
+  // El id siempre tiene el formato t1_xxx, t2_xxx, t3_xxx, t4_xxx o t5_xxx
   if (pregunta.id.startsWith('t1_')) return 'TAREA 1';
   if (pregunta.id.startsWith('t2_')) return 'TAREA 2';
   if (pregunta.id.startsWith('t3_')) return 'TAREA 3';
+  if (pregunta.id.startsWith('t4_')) return 'TAREA 4';
+  if (pregunta.id.startsWith('t5_')) return 'TAREA 5';
   return 'TAREA';
 }
 

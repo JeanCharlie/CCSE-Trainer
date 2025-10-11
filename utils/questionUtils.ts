@@ -35,9 +35,17 @@ export function generarPruebaAleatoria(): PreguntaSeleccionada[] {
     datos.tarea3.preguntas, 
     DISTRIBUCION_PREGUNTAS.TAREA_3
   );
+  const preguntasTarea4 = seleccionarPreguntasAleatorias(
+    datos.tarea4.preguntas, 
+    DISTRIBUCION_PREGUNTAS.TAREA_4
+  );
+  const preguntasTarea5 = seleccionarPreguntasAleatorias(
+    datos.tarea5.preguntas, 
+    DISTRIBUCION_PREGUNTAS.TAREA_5
+  );
   
-  // Combinar todas las preguntas en orden (Tarea 1, luego Tarea 2, luego Tarea 3)
-  return [...preguntasTarea1, ...preguntasTarea2, ...preguntasTarea3];
+  // Combinar todas las preguntas en orden (Tarea 1, 2, 3, 4, 5)
+  return [...preguntasTarea1, ...preguntasTarea2, ...preguntasTarea3, ...preguntasTarea4, ...preguntasTarea5];
 }
 
 /**
@@ -61,6 +69,16 @@ export function obtenerInformacionTareas() {
       totalPreguntas: datos.tarea3.preguntas.length,
       preguntasEnPrueba: DISTRIBUCION_PREGUNTAS.TAREA_3,
     },
+    tarea4: {
+      nombre: datos.tarea4.nombre,
+      totalPreguntas: datos.tarea4.preguntas.length,
+      preguntasEnPrueba: DISTRIBUCION_PREGUNTAS.TAREA_4,
+    },
+    tarea5: {
+      nombre: datos.tarea5.nombre,
+      totalPreguntas: datos.tarea5.preguntas.length,
+      preguntasEnPrueba: DISTRIBUCION_PREGUNTAS.TAREA_5,
+    },
   };
 }
 
@@ -82,7 +100,9 @@ export function obtenerTodasLasPreguntas(): PreguntaSeleccionada[] {
   const todasLasPreguntas = [
     ...datos.tarea1.preguntas,
     ...datos.tarea2.preguntas,
-    ...datos.tarea3.preguntas
+    ...datos.tarea3.preguntas,
+    ...datos.tarea4.preguntas,
+    ...datos.tarea5.preguntas
   ];
   return todasLasPreguntas.map(p => ({
     ...p,

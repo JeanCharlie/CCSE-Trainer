@@ -17,6 +17,8 @@ export interface DatosCCSE {
   tarea1: Tarea;
   tarea2: Tarea;
   tarea3: Tarea;
+  tarea4: Tarea;
+  tarea5: Tarea;
 }
 
 export interface PreguntaSeleccionada extends Pregunta {
